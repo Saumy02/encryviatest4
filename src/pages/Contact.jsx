@@ -22,6 +22,12 @@ import {
   Globe
 } from 'lucide-react';
 import SEO from '../components/SEO';
+import {
+  ORGANIZATION_SCHEMA,
+  LAST_REVIEWED_DATE,
+  buildBreadcrumbSchema,
+  buildFaqSchema
+} from '../data/siteSchema';
 
 // Animation Variants
 const fadeInUp = {
@@ -54,30 +60,51 @@ const scaleIn = {
 };
 
 const serviceTopics = [
-  { label: '🌐 Web & App Dev', value: 'I am interested in Web Development services.' },
-  { label: '🛡️ Cybersecurity & Audit', value: 'I need a Cybersecurity audit or WAPT consulting.' },
-  { label: '🚀 SEO, GEO & AI Growth', value: 'I want to improve my SEO and AI Search Rankings.' },
-  { label: '💼 General Inquiry', value: 'I have a general question about EncryVia services.' }
+  { label: '🌐 Web and App Development', value: 'I am interested in Web and App Development services.' },
+  { label: '🛡️ Cybersecurity', value: 'I am interested in Cybersecurity services.' },
+  { label: '🚀 SEO, GEO and Ads', value: 'I am interested in SEO, GEO and Ads services.' },
+  { label: '💼 Not sure yet', value: 'I am not sure yet and would like to discuss my goals.' }
 ];
 
 const faqs = [
   {
-    q: "How fast will I receive a response after submitting?",
-    a: "We guarantee a response within 24 hours. For urgent inquiries, you can also reach us directly via phone or WhatsApp."
+    q: "What happens after I send a message?",
+    a: "EncryVia reads your message, replies by email with questions about your goals, schedules a call to confirm scope and then sends a proposal."
   },
   {
-    q: "What is your pricing model for new projects?",
-    a: "Our integrated web development, cybersecurity, and digital marketing packages start from ₹25,000. We also create customized proposals tailored to your specific scope."
+    q: "What should I include in my message?",
+    a: "Share your goals, your current website or platform, the service you need and your timeline."
   },
   {
-    q: "Are my project details and ideas kept confidential?",
-    a: "100% Yes. We respect client privacy and are happy to execute a standard Non-Disclosure Agreement (NDA) prior to discussing sensitive project details."
-  },
-  {
-    q: "Do you work with international clients outside India?",
-    a: "Yes! We work with clients across India, North America, Europe, and the Middle East, offering global SEO, international web architecture, and remote cybersecurity monitoring."
+    q: "How do I report a security issue on the EncryVia website?",
+    a: "Email info@encryvia.com with the details, and the team will review it."
   }
 ];
+
+const contactSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ORGANIZATION_SCHEMA,
+    {
+      "@type": "ContactPage",
+      "@id": "https://encryvia.com/contact#webpage",
+      "url": "https://encryvia.com/contact",
+      "name": "Contact EncryVia | Web, Security and Marketing Consultation",
+      "description": "Contact EncryVia to discuss web development, cybersecurity, SEO, GEO or ads. Tell us your goals and we will reply by email.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/contact#breadcrumb" },
+      "mainEntity": { "@id": "https://encryvia.com/#organization" }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/contact#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Contact", url: "https://encryvia.com/contact" }
+    ]),
+    buildFaqSchema("https://encryvia.com/contact#faq", faqs)
+  ]
+};
 
 const Contact = () => {
   // Form State
@@ -152,10 +179,11 @@ const Contact = () => {
   return (
     <>
       <SEO
-        title="Contact EncryVia | Free Quote & Consultation"
-        description="Get your free consultation for web development, cybersecurity or SEO services. Call, email or WhatsApp. 24-hour response time guaranteed."
-        keywords="web development consultation, cybersecurity quote, SEO services contact, digital agency India, free website quote, IT services consultation, EncryVia contact"
+        title="Contact EncryVia | Web, Security and Marketing Consultation"
+        description="Contact EncryVia to discuss web development, cybersecurity, SEO, GEO or ads. Tell us your goals and we will reply by email."
+        keywords="web development consultation, cybersecurity quote, SEO services contact, digital agency India, website quote, IT services consultation, EncryVia contact"
         ogUrl="https://encryvia.com/contact"
+        schema={contactSchema}
       />
 
       <div className="min-h-screen text-white relative overflow-hidden pt-12 pb-24 px-4 sm:px-6 lg:px-8">
@@ -183,7 +211,7 @@ const Contact = () => {
               variants={fadeInUp}
               className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight max-w-4xl mx-auto"
             >
-              Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400">Connect</span> and Build Together
+              Tell us what you are <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400">building, protecting or growing</span>
             </motion.h1>
 
             {/* Subtitle */}
@@ -191,7 +219,7 @@ const Contact = () => {
               variants={fadeInUp}
               className="text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
             >
-              Have a project in mind or just want to learn more? Talk to our web, security, or marketing team today. We're here to help you achieve your goals.
+              Share a few details and our team will reply by email with questions and next steps.
             </motion.p>
           </motion.div>
 
@@ -217,8 +245,8 @@ const Contact = () => {
                   <ShieldCheck size={22} />
                 </div>
                 <div className="text-xs sm:text-sm">
-                  <span className="font-bold text-white block">100% Confidential & Secure</span>
-                  <span>Strict NDA compliance. We never share your contact or business data.</span>
+                  <span className="font-bold text-white block">Security Reports & Privacy</span>
+                  <span>If you found a security issue on our own website, email info@encryvia.com with the details and we will review it.</span>
                 </div>
               </motion.div>
 
@@ -233,26 +261,26 @@ const Contact = () => {
                   <div className="w-10 h-10 rounded-2xl bg-purple-500/20 border border-purple-500/30 text-[rgb(168,85,247)] flex items-center justify-center">
                     <MessageSquare size={20} />
                   </div>
-                  <h2 className="text-2xl font-extrabold text-white">Stay Connected with Us</h2>
+                  <h2 className="text-2xl font-extrabold text-white">What Happens Next</h2>
                 </div>
 
                 <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
-                  Got SEO, GEO, AI Optimization, International Search Strategies, Web Design, or Marketing issues? Looking for partnership opportunities? Reach out we're here to help you beat those web goals.
+                  Plans start from ₹25,000. The final cost depends on scope, and we confirm it after we understand your project.
                 </p>
 
                 {/* How We Can Help Box */}
                 <div className="space-y-4 pt-2">
                   <h3 className="text-sm font-extrabold text-[rgb(168,85,247)] tracking-wider uppercase flex items-center gap-2">
                     <Zap size={14} className="text-amber-400" />
-                    <span>How We Can Help:</span>
+                    <span>Our Scoping Process:</span>
                   </h3>
                   
                   <div className="space-y-3">
                     {[
-                      "SEO consulting and competitor analysis",
-                      "Guidelines for international SEO & web design",
-                      "Backing for your online marketing plan",
-                      "Professional guidance on cyber security issues"
+                      "We read your message and review your website if you share one.",
+                      "We reply by email with questions about your goals.",
+                      "We schedule a call to confirm scope.",
+                      "We send a proposal with deliverables and next steps."
                     ].map((item, idx) => (
                       <motion.div 
                         key={idx}
@@ -270,7 +298,7 @@ const Contact = () => {
 
                 <div className="pt-2 flex items-center gap-3 text-xs sm:text-sm text-gray-400 border-t border-white/10">
                   <Clock size={16} className="text-emerald-400 flex-shrink-0" />
-                  <span>We answer all questions within 24 hours. Your goals and privacy are our priorities.</span>
+                  <span>We review every enquiry carefully and reply by email with clear next steps.</span>
                 </div>
               </motion.div>
             </motion.div>
@@ -292,14 +320,14 @@ const Contact = () => {
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
                   </h3>
                   <p className="text-sm text-gray-300">
-                    Fill out the form below and our team will get back to you with a free consultation and quote.
+                    Share a few details and our team will reply by email with questions and next steps.
                   </p>
                 </div>
 
                 {/* Quick Topic Selection Pills */}
                 <div className="mb-6 space-y-2">
                   <label className="text-xs font-bold uppercase tracking-wider text-[rgb(168,85,247)]">
-                    Select Your Topic / Interest (Optional):
+                    Service of Interest (Optional):
                   </label>
                   <div className="grid grid-cols-2 sm:grid-cols-2 gap-2">
                     {serviceTopics.map((topic, i) => (
@@ -402,7 +430,7 @@ const Contact = () => {
                       id="messages"
                       name="messages"
                       rows={5}
-                      placeholder="Tell us about your project requirements, timeline, or any specific questions..."
+                      placeholder="What are you working on, and what would a good result look like?"
                       value={formData.messages}
                       onChange={handleInputChange}
                       disabled={isSubmitting}
@@ -430,7 +458,7 @@ const Contact = () => {
                     ) : (
                       <>
                         <Send size={18} />
-                        <span>Submit Inquiry</span>
+                        <span>Send Message</span>
                       </>
                     )}
                   </motion.button>
@@ -451,10 +479,10 @@ const Contact = () => {
                         {submitStatus === 'success' ? (
                           <>
                             <CheckCircle2 size={18} />
-                            <span>Message sent successfully! Our team will get back to you soon.</span>
+                            <span>Thank you. We received your message and will reply by email.</span>
                           </>
                         ) : (
-                          <span>❌ Something went wrong. Please check all required fields and try again.</span>
+                          <span>❌ Something went wrong. Please try again, or email info@encryvia.com.</span>
                         )}
                       </motion.div>
                     )}

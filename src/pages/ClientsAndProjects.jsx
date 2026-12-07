@@ -20,6 +20,7 @@ import SEO from '../components/SEO';
 import projectsData from '../data/clientsProjects.json';
 import ClientsSection from '../components/Home/ClientsSection';
 import StrategicPartners from '../components/Project/StrategicPartners';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../data/siteSchema';
 
 const ConnectNow = lazy(() => import('../components/Home/ConnectNow'));
 
@@ -96,13 +97,49 @@ const ClientsAndProjects = () => {
     return projectsData.filter((project) => project.category === activeFilter);
   }, [activeFilter]);
 
+  const projectsSchema = useMemo(() => ({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://encryvia.com/projects#webpage",
+        "url": "https://encryvia.com/projects",
+        "name": "Projects and Case Studies | EncryVia",
+        "description": "See EncryVia web development, cybersecurity and SEO projects, with what we built and the technology behind each one.",
+        "inLanguage": "en-IN",
+        "isPartOf": { "@id": "https://encryvia.com/#website" },
+        "about": { "@id": "https://encryvia.com/#organization" },
+        "dateModified": LAST_REVIEWED_DATE,
+        "breadcrumb": { "@id": "https://encryvia.com/projects#breadcrumb" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": projectsData.map((project, idx) => ({
+            "@type": "ListItem",
+            "position": idx + 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": project.title,
+              "description": project.description,
+              "creator": { "@id": "https://encryvia.com/#organization" }
+            }
+          }))
+        }
+      },
+      buildBreadcrumbSchema("https://encryvia.com/projects#breadcrumb", [
+        { name: "Home", url: "https://encryvia.com/" },
+        { name: "Projects", url: "https://encryvia.com/projects" }
+      ])
+    ]
+  }), []);
+
   return (
     <>
       <SEO
-        title="Clients & Projects | EncryVia Portfolio & Builds"
-        description="Explore five recent builds across web applications, franchise platforms, e-commerce, and cybersecurity. Detailed client showcases, technical architecture, and results."
+        title="Projects and Case Studies | EncryVia"
+        description="See EncryVia web development, cybersecurity and SEO projects, with what we built and the technology behind each one."
         keywords="EncryVia projects, our clients, client portfolio, web application development, franchise directory website, cybersecurity portfolio, e-commerce development"
-        ogUrl="https://encryvia.com/clients-and-projects"
+        ogUrl="https://encryvia.com/projects"
+        schema={projectsSchema}
       />
 
       <div className="min-h-screen text-white font-sans relative pt-10 sm:pt-14 pb-20 overflow-x-hidden w-full max-w-full bg-transparent">
@@ -128,7 +165,7 @@ const ClientsAndProjects = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2"
           >
-            Recent builds across web applications, franchise platforms, e-commerce, and cybersecurity — engineered alongside certified technology partners to deliver measurable real-world outcomes.
+            See what we have built: real-world web development, cybersecurity implementations and digital platforms across healthcare, e-commerce, directories and security infrastructure.
           </motion.p>
         </div>
 
@@ -371,7 +408,15 @@ const ClientsAndProjects = () => {
           {/* Bottom Connect / Contact Banner */}
           <div className="mt-14 sm:mt-20">
             <Suspense fallback={null}>
-              <ConnectNow compact />
+              <ConnectNow
+                compact
+                headingPrefix="Have a "
+                headingHighlight="project"
+                headingSuffix=" in mind?"
+                description="Tell us what you need built, secured or grown."
+                badges={["Initial Consultation", "Responsive Support", "Custom Solutions"]}
+                buttonText="Book a Consultation"
+              />
             </Suspense>
           </div>
         </div>

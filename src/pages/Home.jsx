@@ -1,6 +1,12 @@
 import React, { Suspense, lazy } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 import SEO from '../components/SEO';
+import {
+  ORGANIZATION_SCHEMA,
+  WEBSITE_SCHEMA,
+  LAST_REVIEWED_DATE,
+  buildBreadcrumbSchema
+} from '../data/siteSchema';
 
 // Lazy-loaded components with error handling
 const Hero = lazy(() => 
@@ -104,14 +110,44 @@ const AnimatedSection = React.memo(({ children, className = "", delay = 0 }) => 
   );
 });
 
+const homeSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ORGANIZATION_SCHEMA,
+    WEBSITE_SCHEMA,
+    {
+      "@type": "WebPage",
+      "@id": "https://encryvia.com/#webpage",
+      "url": "https://encryvia.com/",
+      "name": "EncryVia | Web Development, Cybersecurity, SEO and GEO",
+      "description": "Web development company in India with cybersecurity services, SEO, GEO and ads in one team. EncryVia builds, secures and grows your business online.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://encryvia.com/#website"
+      },
+      "about": {
+        "@id": "https://encryvia.com/#organization"
+      },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": {
+        "@id": "https://encryvia.com/#breadcrumb"
+      }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" }
+    ])
+  ]
+};
+
 const Home = () => {
   return (
     <>
       <SEO 
-        title="EncryVia | Web Development, Security & SEO Services in India"
-        description="3-in-1 digital solutions: web development, cybersecurity & AI-driven marketing in India. Fast websites, secure systems, higher rankings. Packages from ₹25K."
-        keywords="web development India, cybersecurity services, SEO services India, digital solutions provider, AI-driven marketing, custom website development, integrated IT services"
-        ogUrl="https://encryvia.com"
+        title="EncryVia | Web Development, Cybersecurity, SEO and GEO"
+        description="Web development company in India with cybersecurity services, SEO, GEO and ads in one team. EncryVia builds, secures and grows your business online."
+        keywords="web development company India, cybersecurity services, digital marketing agency, SEO audit, website code review, cybersecurity audit services, AI chatbot development, SEO services, GEO optimization, ChatGPT optimization, Google Ads management, Meta Ads management, Facebook Ads services, paid advertising services, online marketing services, WordPress development, Shopify store development, e-commerce development, custom website development, web design agency, website security, cloud security, penetration testing, cyber security audit, digital transformation services"
+        ogUrl="https://encryvia.com/"
+        schema={homeSchema}
       />
 
       <div className="min-h-screen bg-transparent overflow-x-clip">
@@ -159,7 +195,7 @@ const Home = () => {
                   Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-pink-400 font-extrabold">Services</span>
                 </h2>
                 <p className="text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mt-4 mx-auto leading-relaxed">
-                  Comprehensive digital solutions designed to elevate your business presence and drive measurable results
+                  Complete web development, cybersecurity services and online marketing services, designed to grow your business presence and deliver real results.
                 </p>
               </div>
 
@@ -214,7 +250,7 @@ const Home = () => {
         {/* 9. Connect Now */}
         <AnimatedSection className="relative py-4 lg:py-6" delay={0.8}>
           <div className="relative z-10">
-            <ConnectNow />
+            <ConnectNow buttonText="Book a Consultation" />
           </div>
         </AnimatedSection>
 

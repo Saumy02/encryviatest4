@@ -21,16 +21,16 @@ const Hero = () => {
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
                   <span className="text-white">Build. Secure. </span>
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400">
-                    Grow
+                    Grow.
                   </span>
                 </h1>
 
                 <div className="space-y-3 text-base sm:text-lg lg:text-xl font-medium text-gray-300 leading-relaxed text-center lg:text-left">
                   <p>
-                    Most businesses juggle a web developer, a security consultant, and a marketing agency and hope they all play nice.
+                    Most companies hire a web engineer, a security specialist and a digital marketing agency separately, then hope the three work well together.
                   </p>
                   <p className="italic text-[rgb(168,85,247)]">
-                    We're all three, working as one. Web development, cybersecurity, and digital marketing under a single roof.
+                    EncryVia is all three, operating as one. We are a web development company in India with cybersecurity services, SEO, GEO optimization and paid ads on a single platform.
                   </p>
                   <p className="pt-1">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400 font-bold not-italic">
@@ -41,25 +41,25 @@ const Hero = () => {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start items-stretch sm:items-center max-w-xl mx-auto lg:mx-0">
-                <Link to="/contact" aria-label="Get started with EncryVia services" className="w-full sm:w-auto">
+                <Link to="/contact" aria-label="Book a consultation with EncryVia" className="w-full sm:w-auto">
                   <motion.button
                     className="w-full sm:w-auto group relative px-6 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-bold rounded-2xl shadow-xl hover:shadow-purple-500/30 text-sm sm:text-base"
                     variants={buttonVariants}
                     whileHover="hover"
                     whileTap="tap"
                   >
-                    <span className="relative z-10">Get Started</span>
+                    <span className="relative z-10">Book a Consultation</span>
                   </motion.button>
                 </Link>
 
-                <Link to="/about-us" aria-label="Learn more about EncryVia" className="w-full sm:w-auto">
+                <Link to="/services" aria-label="View EncryVia services" className="w-full sm:w-auto">
                   <motion.button
                     className="w-full sm:w-auto group px-6 sm:px-8 py-3.5 sm:py-4 border-2 border-purple-500/40 text-[rgb(168,85,247)] font-bold rounded-2xl hover:bg-purple-500/10 hover:border-purple-400 transition text-sm sm:text-base"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
                     <span className="flex items-center justify-center gap-2">
-                      Go Deeper
+                      View Our Services
                     </span>
                   </motion.button>
                 </Link>

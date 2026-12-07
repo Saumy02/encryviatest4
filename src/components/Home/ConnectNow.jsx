@@ -1,7 +1,15 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const ConnectNow = ({ compact = false }) => {
+const ConnectNow = ({
+  compact = false,
+  headingPrefix = "Ready to ",
+  headingHighlight = "Transform",
+  headingSuffix = " Your Business?",
+  description = "Get to know more about us. Relax and feel free to connect with us without any doubt. Let's build something amazing together.",
+  badges = ["Initial Consultation", "Responsive Support", "Custom Solutions"],
+  buttonText = "Connect Now"
+}) => {
   const navigate = useNavigate();
 
   const handleConnectClick = () => {
@@ -32,13 +40,18 @@ const ConnectNow = ({ compact = false }) => {
                   <h3 className={`font-bold text-white leading-tight ${
                     compact ? 'text-xl sm:text-2xl lg:text-3xl' : 'text-3xl sm:text-4xl lg:text-5xl'
                   }`}>
-                    Ready to <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Transform</span> Your Business?
+                    {headingPrefix}
+                    {headingHighlight && (
+                      <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">
+                        {headingHighlight}
+                      </span>
+                    )}
+                    {headingSuffix}
                   </h3>
                   <p className={`text-gray-300 leading-relaxed ${
                     compact ? 'text-xs sm:text-sm lg:text-base max-w-xl' : 'text-lg sm:text-xl lg:text-2xl max-w-2xl'
                   }`}>
-                    Get to know more about us. Relax and feel free to connect with us without any doubt. 
-                    Let's build something amazing together.
+                    {description}
                   </p>
                 </div>
                 
@@ -46,24 +59,14 @@ const ConnectNow = ({ compact = false }) => {
                 <div className={`flex flex-wrap gap-3 sm:gap-6 justify-center lg:justify-start ${
                   compact ? 'text-xs sm:text-sm' : 'text-sm'
                 }`}>
-                  <div className="flex items-center gap-1.5 text-indigo-300">
-                    <svg className="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                    </svg>
-                    <span className="font-medium">Free Consultation</span>
-                  </div>
-                  <div className="flex items-center gap-1.5 text-indigo-300">
-                    <svg className="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                    </svg>
-                    <span className="font-medium">24/7 Support</span>
-                  </div>
-                  <div className="flex items-center gap-1.5 text-indigo-300">
-                    <svg className="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                    </svg>
-                    <span className="font-medium">Custom Solutions</span>
-                  </div>
+                  {badges.map((badge, idx) => (
+                    <div key={idx} className="flex items-center gap-1.5 text-indigo-300">
+                      <svg className="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                      </svg>
+                      <span className="font-medium">{badge}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
 
@@ -76,7 +79,7 @@ const ConnectNow = ({ compact = false }) => {
                   }`}
                 >
                   <span className="relative z-10 flex items-center gap-2">
-                    Connect Now
+                    {buttonText}
                     <svg className={`group-hover:translate-x-1 transition-transform duration-300 ${compact ? 'w-4 h-4' : 'w-6 h-6'}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>

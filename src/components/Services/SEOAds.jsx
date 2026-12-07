@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Sparkles } from 'lucide-react';
 import SEO from '../SEO';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../../data/siteSchema';
 
 const ConnectNow = lazy(() => import('../Home/ConnectNow'));
 
@@ -110,14 +111,60 @@ const FunnelIcon = () => (
   </svg>
 );
 
+const seoAdsSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://encryvia.com/services/seo-geo-and-ads#webpage",
+      "url": "https://encryvia.com/services/seo-geo-and-ads",
+      "name": "SEO, GEO and Google Ads Services | EncryVia",
+      "description": "SEO services, SEO audit, GEO optimization for ChatGPT and Gemini, plus Google Ads and Meta Ads management from one digital marketing agency.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/services/seo-geo-and-ads#breadcrumb" }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/services/seo-geo-and-ads#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Services", url: "https://encryvia.com/services" },
+      { name: "SEO, GEO and Ads", url: "https://encryvia.com/services/seo-geo-and-ads" }
+    ]),
+    {
+      "@type": "Service",
+      "@id": "https://encryvia.com/services/seo-geo-and-ads#service",
+      "name": "SEO, GEO and Ads",
+      "serviceType": "SEO, GEO and paid advertising",
+      "provider": { "@id": "https://encryvia.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "SEO services, SEO audit, GEO optimization for ChatGPT and Gemini, plus Google Ads and Meta Ads management from one digital marketing agency.",
+      "url": "https://encryvia.com/services/seo-geo-and-ads",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SEO, GEO and Ads services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO audit" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GEO optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Ads management" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Meta Ads management" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local SEO" } }
+        ]
+      }
+    }
+  ]
+};
+
 function SEOAds() {
   return (
     <>
       <SEO
-        title="SEO, GEO & Ads Services | EncryVia Marketing"
-        description="Boost rankings with AI-driven SEO, GEO & Google Ads. Get featured in ChatGPT & Google. 25% traffic increase guaranteed. From ₹25K/month."
-        keywords="SEO services India, GEO optimization, Google Ads management, AI-driven SEO, digital marketing services, ChatGPT optimization, local SEO services"
-        ogUrl="https://encryvia.com/services/seo-ads"
+        title="SEO, GEO and Google Ads Services | EncryVia"
+        description="SEO services, SEO audit, GEO optimization for ChatGPT and Gemini, plus Google Ads and Meta Ads management from one digital marketing agency."
+        keywords="SEO services, GEO optimization, Google Ads management, SEO audit services, website SEO audit, technical SEO audit, on-page SEO audit, AI search visibility audit, backlink audit, Meta Ads management, Facebook Ads services, ChatGPT optimization, AI search optimization, paid advertising services, SEO company India, technical SEO, local SEO, online marketing services, digital marketing agency"
+        ogUrl="https://encryvia.com/services/seo-geo-and-ads"
+        schema={seoAdsSchema}
       />
 
       <div className="min-h-screen text-white relative overflow-hidden bg-transparent">
@@ -129,7 +176,7 @@ function SEOAds() {
             </h1>
 
             <p className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
-              Next-generation search discovery combining Google rankings with ChatGPT & Gemini GEO optimization and high-ROI multi-channel ad campaigns.
+              Search discovery planned across Google rankings, GEO optimization for ChatGPT and Gemini, and multi-channel ad campaigns tied to measurable results.
             </p>
           </div>
         </section>
@@ -169,13 +216,13 @@ function SEOAds() {
                   className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white"
                   variants={textVariants}
                 >
-                  We Don't Do "<span className="text-blue-400">Traffic</span>." We Do <span className="text-blue-400">Growth</span>.
+                  We Focus on <span className="text-blue-400">Growth</span>, Not <span className="text-blue-400">Traffic</span>
                 </motion.h3>
                 <motion.p
                   className="text-base sm:text-lg lg:text-xl leading-8 text-gray-300"
                   variants={textVariants}
                 >
-                  Clicks are nice. But conversions? That's way better. We build SEO campaigns and ad programs that actually make people do something beginning with what your crowd is already seeking out.
+                  Clicks matter less than conversions. We build SEO campaigns and ad programs designed to make people take action, starting with what your audience already searches for. As a digital marketing agency and SEO company in India, we measure success by leads, calls and sales.
                 </motion.p>
               </motion.div>
             </div>
@@ -197,22 +244,22 @@ function SEOAds() {
                 {
                   icon: <StrategyIcon />,
                   title: "Strategy to Scale",
-                  description: "We handle the full journey: technical fixes, keyword strategy, optimized content, smart ad funnels, and results you can measure. Every piece is connected because isolated tactics don't move the needle."
+                  description: "We handle the full journey: technical fixes, keyword strategy, optimized content, ad funnels and measurable results. Every piece connects, because isolated tactics rarely move results."
                 },
                 {
                   icon: <TeamIcon />,
                   title: "Team of Thinkers and Executors",
-                  description: "Our specialists cover the full stack: from crawling and indexing to CPC optimization and multi-channel campaign management. We don't just 'run ads' or 'write blogs' we scale performance."
+                  description: "Our specialists cover crawling and indexing through CPC optimization and multi-channel campaign management. We run ads, write content and scale performance as one team."
                 },
                 {
                   icon: <TargetIcon />,
-                  title: "Platform-Neutral, Performance-Obsessed",
-                  description: "We choose the right channels, not the familiar ones. Whether it's organic search, Google Ads, or Facebook retargeting, your campaigns are tailored to behavior, not trends."
+                  title: "Platform-Neutral, Performance-Focused",
+                  description: "We choose the right channels, not the familiar ones. Whether it is organic search, Google Ads or Facebook retargeting, we tailor campaigns to buyer behavior, not trends."
                 },
                 {
                   icon: <FunnelIcon />,
                   title: "Built Into Your Funnel",
-                  description: "We don't work in a vacuum. Your SEO and ads are synced with your site structure, analytics, CRM, and email flows. We optimize for outcomes form fills, sales, calls, leads not just impressions."
+                  description: "We work with your site structure, analytics, CRM and email flows. We optimize for outcomes such as form fills, sales, calls and leads, not impressions alone."
                 }
               ].map((item, index) => (
                 <motion.div
@@ -247,15 +294,33 @@ function SEOAds() {
               title: "SEO Services",
               image: "/image/SEO_page/Easy-to-Read.webp",
               imageAlt: "SEO Services",
-              description: "We don't chase vanity metrics — we target keywords that convert into paying customers. From deep technical audits and on-page optimization to high-authority backlink acquisition, our SEO strategies build compounding search dominance on Google.",
+              description: "We target keywords which convert into paying customers and skip vanity metrics. Our SEO services range from deep technical SEO audits and on-page optimization to link building with quality sources. We build search visibility step by step, and we do not guarantee positions.",
               listTitle: "Core SEO Capabilities:",
               items: [
-                "Full technical SEO audits, crawl budget & Core Web Vitals fixes",
-                "High-intent keyword research backed by buyer search behavior",
-                "On-page content optimization, title tags, and schema markup",
-                "High-authority link building and entity trust signals"
+                "Full technical SEO audits, crawl and indexing fixes and Core Web Vitals improvements",
+                "High-intent keyword research based on buyer search behavior",
+                "On-page content optimization, title tags and schema markup",
+                "Quality link building and entity trust signals"
               ],
               reverse: false
+            },
+            {
+              slug: "seo-audit",
+              badge: "DIAGNOSTIC & ACTION PLAN",
+              title: "SEO Audit",
+              image: "/image/SEO_page/SEO_GEO.webp",
+              imageAlt: "Website SEO Audit & AI Search Visibility Audit",
+              description: "An SEO audit shows why your site ranks where it does and what to fix first. Our SEO audit services cover technical SEO, on-page content, internal links, backlinks and search intent. We rank every issue by impact and effort, then give you a plain-language report and a prioritized action plan. We also check how AI tools read your site. This adds an AI search visibility audit to the standard website SEO audit. An audit alone does not guarantee rankings. It tells you where the gains are.",
+              listTitle: "SEO Audit Scope:",
+              items: [
+                "Technical SEO audit: crawling, indexing, site speed, mobile layout and Core Web Vitals",
+                "On-page SEO audit: titles, headings, content depth, schema markup and keyword targeting",
+                "Content gap analysis against pages ranking for your target terms",
+                "Backlink audit: link quality, risky links and new link opportunities",
+                "AI search visibility audit: crawler access, entity clarity and brand mentions in AI tools",
+                "Prioritized action plan with owners and timelines"
+              ],
+              reverse: true
             },
             {
               slug: "geo-generative-engine-optimization",
@@ -263,15 +328,15 @@ function SEOAds() {
               title: "GEO (Generative Engine Optimization)",
               image: "/image/SEO_page/Search_Generative.webp",
               imageAlt: "Generative Engine Optimization (GEO)",
-              description: "Search has fundamentally shifted toward conversational AI answers. We position your brand directly inside the knowledge models of ChatGPT, Perplexity, Claude, and Google Gemini — ensuring your business is recommended when high-intent buyers ask AI assistants for solutions.",
+              description: "Search is shifting toward conversational AI answers. Our GEO optimization, also called ChatGPT optimization or AI search optimization, makes your brand clear and citable for ChatGPT, Perplexity, Claude and Google Gemini. No one controls an AI answer. We test real buyer questions, track whether you appear and adjust your content over time.",
               listTitle: "GEO Strategies:",
               items: [
-                "Semantic entity optimization for LLM training data and RAG retrieval",
-                "Brand authority citation mapping on ChatGPT, Gemini, and Claude",
-                "Conversational query targeting and answer-engine snippet dominance",
-                "Zero-click search defense and high-converting AI traffic funnels"
+                "Semantic entity optimization so AI systems understand who you are and what you offer",
+                "Brand mention and citation mapping across ChatGPT, Gemini and Claude",
+                "Conversational query targeting and answer-ready content structure",
+                "Defense for zero-click search and landing funnels for AI-referred visitors"
               ],
-              reverse: true
+              reverse: false
             },
             {
               slug: "meta-and-google-ads",
@@ -279,15 +344,15 @@ function SEOAds() {
               title: "Meta & Google Ads",
               image: "/image/SEO_page/Content_Ads.webp",
               imageAlt: "Meta & Google Ads Management",
-              description: "Stop burning ad budgets on clicks that don't convert. We design, manage, and scale hyper-targeted paid acquisition campaigns across Google Search, Performance Max, Instagram, and Facebook with conversion-focused landing pages and precision retargeting.",
+              description: "Stop spending budget on clicks which do not convert. Our Google Ads management and Meta Ads management cover Google Search, Performance Max, Instagram and Facebook campaigns, with conversion-focused landing pages and precise retargeting. These paid advertising services include Facebook Ads services from setup to reporting.",
               listTitle: "Paid Ad Features:",
               items: [
-                "High-intent Google Search, Shopping, and Display campaigns",
-                "Meta (Facebook & Instagram) full-funnel creative & retargeting",
-                "High-converting CRO landing page design & A/B testing",
-                "Real-time ROAS tracking and automated budget optimization"
+                "Google Search, Shopping and Display campaigns for high-intent buyers",
+                "Meta (Facebook and Instagram) full-funnel creative and retargeting",
+                "Conversion-focused landing page design and A/B testing",
+                "ROAS tracking and budget optimization based on live campaign data"
               ],
-              reverse: false
+              reverse: true
             },
             {
               slug: "local-seo",
@@ -295,15 +360,15 @@ function SEOAds() {
               title: "Local SEO",
               image: "/image/SEO_page/SEO_GEO.webp",
               imageAlt: "Local SEO & Map Pack Optimization",
-              description: "Capture high-intent local customers right in your geographic area. We optimize your Google Business Profile, local map pack rankings, geo-targeted landing pages, and regional citations to dominate search results when nearby clients look for your services.",
+              description: "Reach customers in your area when they search nearby. Our local SEO covers your Google Business Profile, map pack visibility, geo-targeted landing pages and regional citations, to improve how you appear when nearby clients look for your services.",
               listTitle: "Local SEO Deliverables:",
               items: [
-                "Google Business Profile (GBP) complete optimization & ranking",
-                "Google Maps 3-Pack visibility and local proximity signals",
+                "Google Business Profile (GBP) optimization",
+                "Google Maps visibility and local proximity signals",
                 "Consistent NAP (Name, Address, Phone) citation management",
-                "Geo-specific landing pages and local review generation strategies"
+                "Geo-specific landing pages and a review request process"
               ],
-              reverse: true
+              reverse: false
             }
           ].map((section, index) => (
             <AnimatedSection
@@ -390,7 +455,14 @@ function SEOAds() {
         {/* Bottom Compact Connect Now Banner */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-1 sm:mt-2 lg:mt-3 mb-4 sm:mb-6 lg:mb-8">
           <Suspense fallback={null}>
-            <ConnectNow compact />
+            <ConnectNow
+              compact
+              headingPrefix="Let's Plan "
+              headingHighlight="Your Growth"
+              headingSuffix=""
+              description="Tell us your goals. We will review your search presence, your visibility in AI tools and your ad accounts, then suggest a first step. Our online marketing services fit startups, SMEs and enterprises."
+              badges={["Initial Consultation", "Responsive Support", "Custom Solutions"]}
+            />
           </Suspense>
         </div>
       </div>

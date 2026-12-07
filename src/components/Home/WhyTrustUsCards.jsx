@@ -4,19 +4,19 @@ import { motion } from 'framer-motion';
 const cardsData = [
   {
     title: "Growth-First Mindset",
-    description: "Markets shift, and so do your customers. Our strategies are built to move with you, not lock you into a plan that stops making sense in six months."
+    description: "Markets change and so do your customers. We build strategy to change with you. If a plan stops making sense in six months, we revise it with you."
   },
   {
     title: "Empathy With Clients",
-    description: "Before we build anything, we listen. Your challenges aren't generic, so your solution shouldn't be either."
+    description: "We listen before we build. Your challenges are specific to your business, so we shape the solution around them."
   },
   {
-    title: "We've Been Where You Are",
-    description: "EncryVia started by solving the exact problems early-stage founders face that's shaped everything about how we work today."
+    title: "We Have Been Where You Are",
+    description: "EncryVia started by solving problems early-stage founders face. This experience shapes how we scope, plan and deliver work today."
   },
   {
-    title: "Scaling Up, Not Just Launching",
-    description: "Launch day is exciting, but it's day one, not the finish line. We stick around to help you grow past it."
+    title: "Support Beyond Launch Day",
+    description: "Launch day is day one. We stay involved after it, so you keep growing once your site or product is live."
   }
 ];
 

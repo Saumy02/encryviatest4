@@ -143,13 +143,32 @@ const BlogPost = () => {
     .filter(p => p.slug !== post.slug && p.title !== post.title)
     .slice(0, 3);
 
+  const postSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.description || "Practical guides on web development, cybersecurity, SEO and GEO by EncryVia.",
+    "author": {
+      "@type": "Organization",
+      "name": post.author || "EncryVia Team"
+    },
+    "publisher": {
+      "@id": "https://encryvia.com/#organization"
+    },
+    "datePublished": post.pubDate ? post.pubDate.split(' ')[0].split('T')[0] : undefined,
+    "dateModified": post.pubDate ? post.pubDate.split(' ')[0].split('T')[0] : undefined,
+    "mainEntityOfPage": `https://encryvia.com/blog/${post.slug}`,
+    ...(post.thumbnail ? { "image": post.thumbnail } : {})
+  };
+
   return (
     <>
       <SEO 
-        title={`${post.title} | EncryVia Insights`}
+        title={`${post.title} | EncryVia Blog`}
         description={post.description || "Read technical architecture, cybersecurity, and digital growth insights by EncryVia."}
         keywords={post.categories ? post.categories.join(', ') : 'EncryVia blog, web development, cybersecurity'}
         ogUrl={`https://encryvia.com/blog/${post.slug}`}
+        schema={postSchema}
       />
 
       <div className="min-h-screen py-4 lg:py-8 px-4 sm:px-6 lg:px-8 text-white relative overflow-x-clip max-w-full">

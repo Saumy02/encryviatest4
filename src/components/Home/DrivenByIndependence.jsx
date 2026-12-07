@@ -5,14 +5,14 @@ const DrivenByIndependence = () => (
     <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
       <div className="lg:w-1/2 text-center lg:text-left space-y-6">
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
-          Driven by Independence. <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400">Fueled by Execution</span>.
+          Independent by Choice. <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400">Driven by Execution</span>.
         </h2>
         <div className="space-y-4 text-base sm:text-lg lg:text-xl text-gray-300 leading-relaxed text-center lg:text-left">
           <p>
-            We like to think creatively; we're not just another corporate clone. Being self-sufficient allows us to think creatively and focus only on the essentials of your project, without any unnecessary delusion.
+            We are an independent digital agency, not a corporate copy. Independence lets us think creatively and focus on what your project needs, with no extras. Our custom website development, security work and SEO planning follow your goals, not a template.
           </p>
           <p>
-            We do it all, from beginning to end. That way, we can maintain our quality, meet our deadlines, and present the results in a way that is easy to understand and of use.
+            We do it all, from the first brief to the final report. Working as one agency keeps quality and timelines in our hands, so results are easy to track, apply and build on. This covers digital transformation services such as redesigns, security audits and online marketing services under one plan.
           </p>
         </div>
       </div>

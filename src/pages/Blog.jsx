@@ -7,15 +7,44 @@ import {
 } from 'lucide-react';
 import SEO from '../components/SEO';
 import fallbackPosts from '../data/mediumPosts.json';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../data/siteSchema';
 
 const categoryFilters = [
   { id: 'all', label: 'All' },
+  { id: 'development', label: 'Web & App Development', match: ['web-development', 'technology', 'clean-code', 'programming', 'code'] },
   { id: 'security', label: 'Cybersecurity', match: ['security', 'cybersecurity', 'firewall', 'waf', 'dmarc'] },
-  { id: 'seo', label: 'SEO & GEO', match: ['seo', 'geo', 'artificial-intelligence', 'search'] },
-  { id: 'development', label: 'Web Dev', match: ['web-development', 'technology', 'clean-code', 'programming', 'code'] },
-  { id: 'marketing', label: 'Marketing & Ads', match: ['digital-marketing', 'google-ads', 'marketing', 'content-strategy'] },
-  { id: 'design', label: 'UI/UX', match: ['design', 'minimal-design', 'canva', 'ui-ux'] }
+  { id: 'seo', label: 'SEO', match: ['seo', 'search', 'audit'] },
+  { id: 'geo', label: 'GEO & AI Search', match: ['geo', 'artificial-intelligence', 'chatgpt', 'ai'] },
+  { id: 'marketing', label: 'Paid Ads', match: ['digital-marketing', 'google-ads', 'meta-ads', 'marketing', 'content-strategy'] }
 ];
+
+const blogSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://encryvia.com/blog#webpage",
+      "url": "https://encryvia.com/blog",
+      "name": "EncryVia Blog | Web, Cybersecurity, SEO and GEO Guides",
+      "description": "Practical guides on web development, cybersecurity, SEO and GEO for startups, SMEs and enterprises.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/blog#breadcrumb" },
+      "mainEntity": {
+        "@type": "Blog",
+        "name": "EncryVia Blog",
+        "url": "https://encryvia.com/blog",
+        "publisher": { "@id": "https://encryvia.com/#organization" }
+      }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/blog#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Blog", url: "https://encryvia.com/blog" }
+    ])
+  ]
+};
 
 const Blog = () => {
   const [posts, setPosts] = useState(fallbackPosts || []);
@@ -124,10 +153,11 @@ const Blog = () => {
   return (
     <>
       <SEO 
-        title="Engineering & Growth Blog | EncryVia Medium Insights"
-        description="Read in-depth technical guides, cybersecurity research, GEO & SEO algorithms, web performance architectures, and growth playbooks by the EncryVia engineering team."
-        keywords="EncryVia blog, Medium articles, cybersecurity blog, SEO vs GEO, Google Ads 2026, web architecture, clean code, DMARC security"
+        title="EncryVia Blog | Web, Cybersecurity, SEO and GEO Guides"
+        description="Practical guides on web development, cybersecurity, SEO and GEO for startups, SMEs and enterprises."
+        keywords="EncryVia blog, Medium articles, cybersecurity blog, SEO vs GEO, GEO optimization, website code review, cyber security audit, Google Ads management"
         ogUrl="https://encryvia.com/blog"
+        schema={blogSchema}
       />
 
       <div className="min-h-screen py-4 lg:py-6 px-4 sm:px-6 lg:px-8 text-white relative overflow-x-clip max-w-full">
@@ -140,9 +170,9 @@ const Blog = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight break-words px-2"
           >
-            Insights, Architecture &{' '}
+            Practical guides on{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-pink-400">
-              Cyber Research
+              web, security and search
             </span>
           </motion.h1>
 
@@ -152,7 +182,7 @@ const Blog = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2"
           >
-            Deep technical breakdowns, AI search methodologies, enterprise security protocols, and performance marketing playbooks published by our core engineering team.
+            Short, specific articles for founders, owners and teams who want to build and protect a business online.
           </motion.p>
 
           {/* Medium Profile Badge CTA */}

@@ -4,13 +4,13 @@
     "title": "Website Design",
     "image": "/image/Web_dev/Custom_Websites.webp",
     "imageAlt": "Website Design & Development",
-    "description": "We don't just build websites to look pretty — we create digital workhorses. Each website is handcrafted to showcase your brand, guide your users, and deliver measurable results. From mobile responsiveness to high-conversion design, we transform your site into an asset, not just an address.",
+    "description": "A good website does more than look good. We design websites to show your brand, guide your visitors and deliver measurable results. As a web design agency, we focus on responsive website design and conversion-led layouts, so your site works as an asset for your business.",
     "listTitle": "What We Deliver:",
     "items": [
-      "Personalized UI/UX tailored to your brand and business goals",
-      "Mobile-first responsive design across all screen sizes",
-      "SEO-friendly architecture with clean, scalable code",
-      "Built on WordPress, Shopify, or modern custom stacks"
+      "Personalized UI/UX built around your brand and business goals",
+      "Mobile-first responsive website design across all screen sizes",
+      "SEO-friendly website architecture with clean, scalable code",
+      "WordPress development, Shopify store development or a modern custom stack"
     ],
     "reverse": false
   },
@@ -19,28 +19,65 @@
     "title": "Mobile App Development",
     "image": "/image/Web_dev/WEB_Development.webp",
     "imageAlt": "Mobile App Development",
-    "description": "Expand your reach into the hands of your users with high-performance native and cross-platform mobile applications. We build intuitive, secure iOS and Android apps with smooth 60fps interactions, offline capabilities, and instant API syncing.",
+    "description": "Reach your users on their phones with native and cross-platform mobile applications. Our mobile app development covers intuitive, secure iOS and Android apps, with smooth interactions and reliable data sync with your systems through APIs.",
     "listTitle": "Mobile Capabilities:",
     "items": [
       "Cross-platform mobile apps for iOS and Android",
-      "Intuitive mobile UI/UX and gesture-driven workflows",
-      "Real-time push notifications and background data sync",
-      "App Store and Google Play deployment & compliance"
+      "Intuitive mobile UI/UX and gesture-based workflows",
+      "Push notifications and background data sync",
+      "App Store and Google Play submission support"
     ],
     "reverse": true
+  },
+  {
+    "slug": "ai-chatbot-development",
+    "title": "AI Chatbot Development",
+    "image": "/image/SEO_page/Search_Generative.webp",
+    "imageAlt": "AI Chatbot Development",
+    "description": "Answer customer questions and capture leads around the clock with a chatbot built around your business. Our AI chatbot development covers custom chatbot development for websites, apps and messaging channels. We connect large language models to your own content and systems, so answers come from your information.",
+    "extraParagraph": "A chatbot is only as useful as the information behind it. We link it to your documents, product data and CRM, set clear limits on which topics it answers, and test it with real customer questions before launch. When an answer is uncertain, the chatbot hands the conversation to your team. AI models sometimes give wrong answers, so we add guardrails and review paths. Security shapes the design. We add controls against prompt injection, limit which data the model reaches, and handle conversation logs under your privacy rules.",
+    "listTitle": "Chatbot Capabilities:",
+    "items": [
+      "Customer support chatbot trained on your knowledge base and FAQs",
+      "Lead qualification and appointment booking inside the chat",
+      "RAG chatbot grounded in your own documents, so answers point back to your sources",
+      "Website chat widgets and in-app conversational AI assistants",
+      "Messaging channel bots, including WhatsApp chatbot development where the platform supports your use case",
+      "CRM, helpdesk and calendar integrations, with human hand-off",
+      "Conversation analytics showing common questions and content gaps"
+    ],
+    "reverse": false
   },
   {
     "slug": "ecommerce-development",
     "title": "E-Commerce Development",
     "image": "/image/Web_dev/A Smarter.webp",
     "imageAlt": "E-Commerce Development",
-    "description": "Turn visitors into repeat buyers with high-converting, lightning-fast e-commerce platforms. From custom Shopify stores and WooCommerce builds to enterprise headless commerce, we engineer seamless shopping carts, checkout funnels, and payment gateway integrations.",
+    "description": "Turn visitors into repeat buyers with a fast, easy-to-use online store. Our e-commerce development covers custom Shopify store development and WooCommerce builds, up to headless commerce for larger catalogs. We set up carts, checkout flows and payment gateway integrations.",
     "listTitle": "E-Commerce Solutions:",
     "items": [
-      "Custom Shopify & WooCommerce storefront design",
-      "Frictionless checkout flows & multi-currency payment gateways",
-      "Inventory management, CRM, and automated shipping sync",
+      "Custom Shopify and WooCommerce storefront design",
+      "Smooth checkout flows and payment gateway integrations, with multi-currency support where your market needs it",
+      "Inventory, CRM and shipping sync",
       "Conversion rate optimization (CRO) tuned for mobile shoppers"
+    ],
+    "reverse": true
+  },
+  {
+    "slug": "website-code-review",
+    "title": "Website Code Review",
+    "image": "/image/CyberSecurity/Security.webp",
+    "imageAlt": "Website Code Review",
+    "description": "A second review finds problems before users or attackers do. Our website code review covers code quality, performance, security and maintainability for WordPress themes and plugins, React and Next.js apps and custom stacks. You receive a written report with findings ranked by severity and clear fixes for your developers.",
+    "extraParagraph": "We review code you inherited, code from a previous vendor and code you plan to launch. We also flag technical debt, so you see what to fix now and what to schedule. For sensitive systems, our cybersecurity team adds a secure code review.",
+    "listTitle": "What We Review:",
+    "items": [
+      "Source code review for logic errors, unsafe patterns and secure coding gaps",
+      "Performance review of scripts, queries and assets, tied to Core Web Vitals",
+      "Dependency and plugin review for outdated or vulnerable packages",
+      "Code structure, readability and maintainability, including technical debt",
+      "SEO-friendly markup and basic accessibility checks",
+      "Written report with prioritized fixes, plus optional fix and retest support"
     ],
     "reverse": false
   },
@@ -49,13 +86,13 @@
     "title": "Secure by Design",
     "image": "/image/Web_dev/Built_with_security.webp",
     "imageAlt": "Secure by Design",
-    "description": "Websites and apps today face constant pressure from performance expectations and security threats. We engineer with purpose and precision, embedding defense-in-depth architecture, SSL/HTTPS encryption, and hardened server configurations from day one.",
+    "description": "Websites and apps face constant pressure from performance expectations and security threats. We build with security in mind from day one. Our secure website development approach includes layered defenses, SSL/HTTPS encryption and hardened server configurations, and our cybersecurity team reviews each build before launch.",
     "listTitle": "How We Secure It:",
     "items": [
-      "Enterprise-grade SSL/HTTPS encryption & secure header policies",
-      "Input sanitization, firewall configuration & DDoS protection",
-      "Cloud-ready architecture with automated encrypted backups",
-      "Ongoing security updates and vulnerability patching"
+      "SSL/HTTPS encryption and secure header policies",
+      "Input sanitization, firewall configuration and DDoS protection through your hosting or CDN layer",
+      "Cloud-ready architecture with automated, encrypted backups",
+      "Ongoing security updates and vulnerability patching for stronger website security"
     ],
     "reverse": true
   }

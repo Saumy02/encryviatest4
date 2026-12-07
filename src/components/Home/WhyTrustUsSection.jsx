@@ -33,7 +33,7 @@ const WhyTrustUsSection = () => (
                 <ShieldCheck size={20} className="text-[rgb(168,85,247)]" />
               </div>
               <span className="pt-0.5">
-                We're a hands-on digital team helping businesses navigate the modern web with secure platforms, creative marketing, and data-driven strategies built around real budgets and real timelines.
+                We are a hands-on digital team. We help companies grow online with secure platforms and practical advertising, and each strategy rests on data. Our SEO services and paid advertising services fit real budgets and real timelines.
               </span>
             </li>
             <li className="flex items-start gap-3.5">
@@ -41,7 +41,7 @@ const WhyTrustUsSection = () => (
                 <CheckCircle2 size={20} className="text-emerald-400" />
               </div>
               <span className="pt-0.5">
-                Built entirely in-house by developers, data analysts, and cybersecurity specialists because real impact starts when every discipline works under one roof.
+                Developers, data analysts and cybersecurity specialists work in-house. Real impact starts when every discipline follows one plan, so your website security, web design and marketing teams share the same brief.
               </span>
             </li>
             <li className="flex items-start gap-3.5">
@@ -49,7 +49,7 @@ const WhyTrustUsSection = () => (
                 <Zap size={20} className="text-amber-400" />
               </div>
               <span className="pt-0.5">
-                Lean team, proven range: we bring hustle and creativity to every project, backed by real experience across SaaS, eCommerce, and enterprise-grade systems.
+                We are a lean team with hands-on experience across SaaS, business and enterprise-grade systems. We bring conviction and creativity to every e-commerce development and web app project.
               </span>
             </li>
             <li className="flex items-start gap-3.5">
@@ -57,13 +57,13 @@ const WhyTrustUsSection = () => (
                 <TrendingUp size={20} className="text-cyan-400" />
               </div>
               <span className="pt-0.5">
-                Growth-first mindset: from SEO and paid ads to secure, scalable digital products, everything we build is designed to deliver measurable, trackable results.
+                Our mindset is growth first. From SEO and Meta Ads management to secure, scalable online products, we design everything to deliver measurable, trackable results.
               </span>
             </li>
           </ul>
 
           <p className="text-base sm:text-lg leading-relaxed text-gray-300 italic pt-2 border-t border-white/10 text-left">
-            Whether you're launching, scaling, or chasing your next big milestone, EncryVia builds for where your business is going, not just where it started.
+            Whether you are starting out, scaling or aiming for your next milestone, EncryVia builds for where your business is going, as well as where it began.
           </p>
         </div>
       </div>

@@ -13,6 +13,7 @@ import {
   ExternalLink 
 } from 'lucide-react';
 import SEO from '../components/SEO';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../data/siteSchema';
 
 const ConnectNow = lazy(() => import('../components/Home/ConnectNow'));
 
@@ -22,15 +23,17 @@ const servicesData = [
     number: '01',
     title: 'Web & App Development',
     badge: 'Engineering & Architecture',
-    tagline: 'Scalable Platforms That Look Exceptional & Perform Flawlessly',
+    tagline: 'Scalable Platforms With Clean Design and Fast Performance',
     description:
-      'We engineer fast, responsive, and secure digital products. From high-converting SaaS dashboards and tailored eCommerce engines to seamless mobile apps, every line of code is crafted for performance, rock-solid security, and business growth.',
+      'We engineer fast, responsive and secure digital products. Our custom website development and web app development cover SaaS dashboards, tailored e-commerce development, mobile apps, AI chatbot development and website code review, including WordPress development and Shopify store development. Every build is tested for performance and security, then aimed at your business goals.',
     features: [
-      'Custom Full-Stack Web Applications & SaaS Dashboards',
-      'Native & Cross-Platform Mobile Apps (iOS & Android)',
-      'Ultra-Fast Jamstack, Next.js / React Architecture',
-      'Robust REST & GraphQL APIs with High Availability',
-      'Modern UI/UX Design Systems & Core Web Vitals Optimization',
+      'Custom full-stack web applications and SaaS dashboards',
+      'Native and cross-platform mobile apps for iOS and Android',
+      'AI chatbot development for support, lead capture and conversational assistants',
+      'Website code review for quality, performance and security',
+      'Fast React and Next.js architecture, including Jamstack builds',
+      'REST and GraphQL APIs designed for reliability under load',
+      'UI/UX design systems and Core Web Vitals optimization',
     ],
     imageUrl: '/image/Web_dev/WEB_Development.webp',
     imageAlt: 'Web & App Development at EncryVia',
@@ -45,15 +48,15 @@ const servicesData = [
     number: '02',
     title: 'Cybersecurity & Auditing',
     badge: 'Offensive Security & VAPT',
-    tagline: 'Proactive Enterprise Defense Built In — Not Bolted On',
+    tagline: 'Cybersecurity Built In, Not Bolted On',
     description:
-      'Protect your digital assets, sensitive data, and brand trust with offensive penetration testing (VAPT), continuous vulnerability assessments, and OWASP Top 10 audits before attackers can strike.',
+      'Protect your data, digital assets and brand trust. Our cybersecurity services include penetration testing (VAPT), cyber security audits, regular vulnerability assessments and OWASP Top 10 audits. We aim to find weaknesses before attackers do.',
     features: [
-      'Vulnerability Assessment & Penetration Testing (VAPT)',
-      'OWASP Top 10 Web Application & API Security Audits',
-      'Cloud Infrastructure & Server Security Hardening',
-      'Source Code Review & Zero-Day Threat Mitigation',
-      'Executive Compliance & Detailed Technical Remediation Reports',
+      'Vulnerability assessment and penetration testing (VAPT)',
+      'OWASP Top 10 web application and API security audits',
+      'Cloud security and server hardening',
+      'Source code review and secure coding guidance',
+      'Executive summaries and detailed technical remediation reports',
     ],
     imageUrl: '/image/CyberSecurity/Security.webp',
     imageAlt: 'Cybersecurity and WAPT Audits at EncryVia',
@@ -68,15 +71,15 @@ const servicesData = [
     number: '03',
     title: 'SEO, GEO & AI-Powered Ads',
     badge: 'Next-Gen Search & AI Discovery',
-    tagline: 'Discovered by Both Google and Modern AI Engines (ChatGPT & Perplexity)',
+    tagline: 'Visible on Google and in AI Answers',
     description:
-      'Search has changed forever. We combine technical SEO, high-ROI paid ads, and pioneering Generative Engine Optimization (GEO) so your business dominates conventional search results while being cited as the top recommendation in AI answers.',
+      'Search keeps changing. Some buyers now ask ChatGPT and Perplexity before they use Google. As a digital marketing agency, we combine technical SEO services, data-driven paid advertising services and Generative Engine Optimization (GEO), so you appear in traditional results and are ready for AI answers. No one controls what an AI tool says. We measure your presence and adjust over time.',
     features: [
-      'Generative Engine Optimization (GEO) for ChatGPT & Perplexity',
-      'Technical, On-Page & Semantic Entity SEO',
-      'Data-Driven Google Ads & Multi-Channel PPC Campaigns',
-      'High-Converting Landing Page & Funnel Optimization',
-      'AI-Era Brand Authority & Zero-Click Search Dominance',
+      'GEO optimization for ChatGPT and Perplexity',
+      'SEO audit, plus technical, on-page and semantic entity SEO',
+      'Google Ads management and multi-channel PPC, including Meta Ads management and Facebook Ads services',
+      'Landing page and funnel optimization',
+      'Brand authority built for AI-era and zero-click search',
     ],
     imageUrl: '/image/SEO_page/SEO_GEO.webp',
     imageAlt: 'SEO, GEO and AI-Powered Ads at EncryVia',
@@ -88,14 +91,60 @@ const servicesData = [
   },
 ];
 
+const servicesSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://encryvia.com/services#webpage",
+      "url": "https://encryvia.com/services",
+      "name": "Our Services | Web, Cybersecurity, SEO and GEO | EncryVia",
+      "description": "Web and app development, cybersecurity services and SEO, GEO and ads from one team. Explore EncryVia services for startups, SMEs and enterprises.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/services#breadcrumb" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Web and App Development",
+            "url": "https://encryvia.com/services/web-and-app-development"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cybersecurity and Auditing",
+            "url": "https://encryvia.com/services/cybersecurity"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SEO, GEO and Ads",
+            "url": "https://encryvia.com/services/seo-geo-and-ads"
+          }
+        ]
+      }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/services#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Services", url: "https://encryvia.com/services" }
+    ])
+  ]
+};
+
 const Services = () => {
   return (
     <>
       <SEO 
-        title="Our Services | Web Development, Cybersecurity & AI SEO - EncryVia"
-        description="Explore EncryVia's core services: Web & App Development, Offensive Cybersecurity Audits (VAPT), and AI-driven SEO, GEO & Paid Ads."
-        keywords="EncryVia services, web development, cybersecurity, penetration testing, SEO and GEO, AI marketing, digital solutions India"
+        title="Our Services | Web, Cybersecurity, SEO and GEO | EncryVia"
+        description="Web and app development, cybersecurity services and SEO, GEO and ads from one team. Explore EncryVia services for startups, SMEs and enterprises."
+        keywords="web development company India, cybersecurity services, digital marketing agency, SEO audit, website code review, cybersecurity audit services, AI chatbot development, custom website development, e-commerce development, penetration testing, cyber security audit, website security, cloud security, SEO services, GEO optimization, ChatGPT optimization, Google Ads management, Meta Ads management, Facebook Ads services, paid advertising services, online marketing services, digital transformation services"
         ogUrl="https://encryvia.com/services"
+        schema={servicesSchema}
       />
 
       <div className="min-h-screen relative pt-10 sm:pt-14 pb-20 text-white font-sans overflow-x-hidden w-full max-w-full bg-transparent">
@@ -121,7 +170,7 @@ const Services = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2"
           >
-            We unite cutting-edge web & mobile engineering, proactive cybersecurity auditing, and next-generation AI search optimization under one roof to accelerate your digital advantage.
+            EncryVia brings web and mobile engineering, proactive cybersecurity auditing and AI search optimization under one roof. As a web development company in India and a digital marketing agency, we plan all three together.
           </motion.p>
         </div>
 
@@ -231,7 +280,14 @@ const Services = () => {
           {/* Bottom Connect / Contact Banner */}
           <div className="mt-12 sm:mt-16">
             <Suspense fallback={null}>
-              <ConnectNow compact />
+              <ConnectNow
+                compact
+                headingPrefix="Let's Build Your "
+                headingHighlight="Digital Growth"
+                headingSuffix=" Plan"
+                description="Tell us about your goals. We will review your website, security and search presence, then suggest a first step. Whether you need full digital transformation services or one targeted fix, we are ready to talk."
+                badges={["Initial Consultation", "Responsive Support", "Custom Solutions"]}
+              />
             </Suspense>
           </div>
         </div>

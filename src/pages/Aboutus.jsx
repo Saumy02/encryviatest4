@@ -3,6 +3,11 @@ import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { ShieldCheck, Award, GraduationCap, Building2, CheckCircle2, Handshake, Sparkles, ArrowRight, Users, Layers, TrendingUp, Sliders, GitMerge, FileText, Bot, Check, Lightbulb, LayoutGrid, Cpu } from "lucide-react";
 import SEO from "../components/SEO";
+import {
+  ORGANIZATION_SCHEMA,
+  LAST_REVIEWED_DATE,
+  buildBreadcrumbSchema
+} from "../data/siteSchema";
 
 import WhyTrustUsCards from "../components/Home/WhyTrustUsCards";
 import TimelineSection from "../components/Home/TimelineSection";
@@ -32,18 +37,18 @@ const imageVariants = {
 // Data for sections
 const aboutSections = [
   {
-    title: "All Development, Security, and Modern Marketing Under One Roof",
+    title: "Development, Security and Marketing Under One Roof",
     image: "/image/About_US/Holistic.webp",
     imageAlt: "Development, Security, and Marketing Approach",
     description:
-      "Why juggle multiple vendors when one partner can do it all? EncryVia integrates web development, security, and AI-powered marketing under one roof creating synergy where security builds trust, architecture enhances SEO/GEO performance, and AI optimization drives future-ready business growth.",
-    listTitle: "Why One Partner Changes Everything:",
+      "Managing several vendors costs time. Briefs get repeated, priorities compete and gaps open between teams. EncryVia brings web development, security and AI-powered marketing into one plan so each supports the others. Security earns visitor trust. Site architecture supports SEO and GEO performance. AI optimization prepares your content for how people increasingly search.",
+    listTitle: "What One Partner Changes",
     items: [
-      "Seamless Integration - All services work together, not separately",
-      "Unified Strategy - Aligned objectives, not competing priorities",
-      "Single Contact - One team, faster decisions",
-      "Cross-Optimization - Each service enhances the others",
-      "Complete Solutions - Maximum results, minimum oversight",
+      "Seamless Integration: All services follow one plan instead of running in parallel.",
+      "Unified Strategy: One set of goals, so priorities do not compete.",
+      "Single Contact: One team means faster decisions.",
+      "Cross-Optimization: Each service strengthens the others. A fast, well-structured build helps rankings, and secure pages protect visitor trust.",
+      "Complete Coverage: Build, protection and growth handled together, with less coordination work for you.",
     ],
     reverse: false,
   },
@@ -52,30 +57,30 @@ const aboutSections = [
     image: "/image/About_US/Transparent.webp",
     imageAlt: "Development Process",
     description:
-      "No guesswork, no surprises. Every EncryVia project delivers clear expectations, defined metrics, and regular updates that translate complex tech into actionable business insights tracking development, security, SEO, and conversions for trusted growth decisions.",
-    listTitle: "Complete Project Transparency & Accountability:",
+      "You know what to expect at each stage. Every project starts with clear expectations and defined metrics. You then receive regular updates in plain business language. They cover development, security, SEO and conversions, so you make growth decisions with real numbers.",
+    listTitle: "Project Transparency and Accountability",
     items: [
-      "Milestone-Driven Progress - Clear deliverables with defined timelines",
-      "Real-Time Dashboards - Live project status and performance metrics",
-      "Business-Focused Analytics - Technical data translated into ROI insights",
-      "Budget Transparency - Detailed cost breakdowns, no hidden fees",
-      "Guaranteed Results - Measurable outcomes with performance commitments",
+      "Milestone-Driven Progress: Clear deliverables with agreed timelines.",
+      "Project Dashboards: Status and performance metrics in one place.",
+      "Business-Focused Analytics: Technical data translated into return on investment.",
+      "Budget Transparency: Itemized costs, agreed in writing before work starts.",
+      "Measurable Outcomes: Targets set at the start and reported against throughout.",
     ],
     reverse: true,
   },
   {
-    title: "Flexible Packages That Scale With Your Business",
+    title: "Flexible Packages Built to Scale With Your Business",
     image: "/image/About_US/Flexible Packages That Scale With Your Business.webp",
     imageAlt: "Flexible Packages That Scale With Your Business",
     description:
-      "Start small, scale smart. Our modular services grow with you from startup security basics to enterprise-grade defense. Add services as needed, pivot when markets shift, and build digital capabilities without restrictive contracts or vendor lock-in.",
-    listTitle: "Scalable Solutions That Grow With You:",
+      "Start small and add services as you grow. Our packages are modular, from security basics for a startup to enterprise-grade protection. Add services when you need them and change direction when your market shifts. We aim to keep contracts light and avoid vendor lock-in.",
+    listTitle: "Scalable Solutions",
     items: [
-      "Modular Architecture - Add or modify services without disruption",
-      "Growth-Stage Optimization - Tailored strategies for every business size",
-      "Flexible Engagement - Project, retainer, or hybrid arrangements",
-      "No Vendor Lock-in - Complete freedom to scale or pivot",
-      "Future-Ready Planning - Strategies for rapid growth and emerging tech",
+      "Modular Services: Add or change services without disrupting what already runs.",
+      "Growth-Stage Fit: Strategy sized for your stage, from first launch to enterprise scale.",
+      "Flexible Engagement: Project, retainer or a mix of both.",
+      "No Vendor Lock-In: You keep the freedom to scale or change direction.",
+      "Forward Planning: Strategy built for fast growth and new technology.",
     ],
     reverse: false,
   },
@@ -84,18 +89,50 @@ const aboutSections = [
     image: "/image/About_US/Future-Ready.webp",
     imageAlt: "Future-Ready with Generative Engine Optimization (GEO)",
     description:
-      "While others optimize for yesterday's search, we prepare you for tomorrow's AI discovery. EncryVia's GEO expertise gets you found when customers ask ChatGPT, Gemini, and other AI assistants positioning your business to lead where search is heading.",
-    listTitle: "AI-Powered Search Domination:",
+      "Search is changing. Some buyers now ask ChatGPT, Gemini and other AI assistants for recommendations before they open Google. EncryVia's GEO work makes your content clear and easy for those tools to read and cite. No one controls an AI answer, so we measure your presence and adjust over time.",
+    listTitle: "How We Approach GEO",
     items: [
-      "AI-First Content - Optimized for comprehension across all AI platforms",
-      "First-Mover Advantage - Establish authority before competitors discover GEO",
-      "Conversational Query Mastery - Content structured for natural language search",
-      "Multi-Platform Coverage - Visibility across ChatGPT, Gemini, Claude, and emerging AI",
-      "Integrated SEO + GEO - Combined traditional and AI optimization for maximum exposure",
+      "AI-Ready Content: Written and structured so AI platforms understand it.",
+      "Early Authority: Many businesses have not started GEO yet. Starting early gives you time to build authority.",
+      "Conversational Queries: Content shaped around the natural-language questions people ask AI assistants.",
+      "Multi-Platform Coverage: Content prepared for ChatGPT, Gemini, Claude, Perplexity and other assistants.",
+      "Integrated SEO and GEO: Traditional search and AI optimization planned together.",
     ],
     reverse: true,
   },
 ];
+
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ORGANIZATION_SCHEMA,
+    {
+      "@type": "AboutPage",
+      "@id": "https://encryvia.com/about-us#webpage",
+      "url": "https://encryvia.com/about-us",
+      "name": "About Us | EncryVia Integrated Digital Solutions",
+      "description": "EncryVia is an integrated digital agency in Gurugram, India. One in-house team handles web development, cybersecurity and SEO/GEO marketing.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://encryvia.com/#website"
+      },
+      "about": {
+        "@id": "https://encryvia.com/#organization"
+      },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": {
+        "@id": "https://encryvia.com/about-us#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://encryvia.com/#organization"
+      }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/about-us#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "About Us", url: "https://encryvia.com/about-us" }
+    ])
+  ]
+};
 
 const AnimatedSection = ({ children, className = "", delay = 0 }) => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
@@ -120,9 +157,10 @@ function OurTeam() {
     <>
       <SEO
         title="About Us | EncryVia Integrated Digital Solutions"
-        description="Learn about EncryVia's integrated approach to web development, cybersecurity, and AI-driven growth marketing."
-        keywords="About EncryVia, integrated IT agency, cybersecurity company India, web development team, growth marketing partner"
+        description="EncryVia is an integrated digital agency in Gurugram, India. One in-house team handles web development, cybersecurity and SEO/GEO marketing."
+        keywords="digital transformation services, full-stack digital agency, integrated digital agency, web development and cybersecurity company, SEO and GEO agency India, GEO optimization, AI search marketing, digital marketing agency, website security"
         ogUrl="https://encryvia.com/about-us"
+        schema={aboutSchema}
       />
 
       <div className="min-h-screen bg-transparent text-white pt-10 sm:pt-14 pb-16 overflow-x-clip font-sans max-w-full">
@@ -134,7 +172,7 @@ function OurTeam() {
           </h1>
 
           <p className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
-            We are an integrated digital agency merging web engineering, cybersecurity auditing, and AI search marketing under a single agile roof.
+            EncryVia is an integrated digital agency. One agile team handles web engineering, cybersecurity auditing and AI search marketing.
           </p>
         </AnimatedSection>
 
@@ -163,7 +201,7 @@ function OurTeam() {
                     <Users className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    In-house team of SEO analysts, full-stack developers, and cybersecurity engineers no outsourcing, no handoffs.
+                    <strong className="text-white">In-house team:</strong> SEO analysts, full-stack developers and cybersecurity engineers work together. No outsourcing and no hand-offs between companies.
                   </p>
                 </div>
 
@@ -172,7 +210,7 @@ function OurTeam() {
                     <Layers className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Proven experience across SaaS platforms, eCommerce stores, and enterprise software systems.
+                    <strong className="text-white">Hands-on experience:</strong> Work across SaaS platforms, e-commerce stores and enterprise software systems.
                   </p>
                 </div>
 
@@ -181,7 +219,7 @@ function OurTeam() {
                     <TrendingUp className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Data-driven strategy focused on measurable ROI not vanity metrics.
+                    <strong className="text-white">Data-driven strategy:</strong> Plans tied to measurable return on investment, not vanity metrics.
                   </p>
                 </div>
 
@@ -190,7 +228,7 @@ function OurTeam() {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Trusted by startups, SMBs, and enterprise brands to build secure, scalable digital solutions.
+                    <strong className="text-white">Built for your size:</strong> Secure, scalable digital solutions for startups, SMBs and enterprise teams.
                   </p>
                 </div>
               </div>
@@ -202,7 +240,7 @@ function OurTeam() {
                     <Sliders className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Flexible strategy that scales as your business grows built for long-term durability, not quick fixes.
+                    <strong className="text-white">Flexible strategy:</strong> Plans scale as your business grows. We build for long-term durability and avoid quick fixes.
                   </p>
                 </div>
 
@@ -211,7 +249,7 @@ function OurTeam() {
                     <GitMerge className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    One integrated team for web development, cybersecurity, and digital marketing no silos.
+                    <strong className="text-white">One integrated team:</strong> Web development, cybersecurity and digital marketing work as one. No silos.
                   </p>
                 </div>
 
@@ -220,7 +258,7 @@ function OurTeam() {
                     <FileText className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Transparent reporting and communication at every project stage.
+                    <strong className="text-white">Transparent reporting:</strong> Clear communication and reporting at every project stage.
                   </p>
                 </div>
 
@@ -229,7 +267,7 @@ function OurTeam() {
                     <Bot className="w-5 h-5" />
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    GEO (Generative Engine Optimization) expertise get recommended by ChatGPT, Perplexity, and Google AI Overviews.
+                    <strong className="text-white">GEO expertise:</strong> Generative Engine Optimization to improve how ChatGPT, Perplexity and Google AI Overviews understand and cite your business.
                   </p>
                 </div>
               </div>
@@ -245,7 +283,7 @@ function OurTeam() {
                   Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-pink-400 font-extrabold">vision</span>
                 </h3>
                 <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                  Help businesses of every size compete in both traditional search and AI-powered discovery through digital solutions engineered for security, speed, and long-term growth.
+                  Help businesses of every size compete in traditional search and in AI-powered discovery. We engineer our solutions for security, speed and long-term growth.
                 </p>
               </motion.div>
 
@@ -257,7 +295,7 @@ function OurTeam() {
                   Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-pink-400 font-extrabold">mission</span>
                 </h3>
                 <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                  Build, secure, and grow your business through in-house web development, cybersecurity, and SEO/GEO marketing engineered to earn visibility from Google rankings to AI assistant recommendations.
+                  Build, secure and grow your business through in-house web development, cybersecurity and SEO/GEO marketing. We engineer for visibility across Google rankings and AI assistant answers.
                 </p>
               </motion.div>
             </div>
@@ -342,10 +380,10 @@ function OurTeam() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-8 sm:mb-10">
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-                Extraordinary Digital Products
+                Digital Products Built to Perform
               </h2>
               <p className="text-gray-300 text-base sm:text-lg max-w-3xl mx-auto mt-3 leading-relaxed">
-                We play to our strengths: for years we've been ideating, creating and shipping wonderful things on the internet.
+                We play to our strengths. We design, build and ship digital products for growing businesses.
               </p>
             </div>
 
@@ -360,11 +398,11 @@ function OurTeam() {
                       <Lightbulb className="w-5 h-5" />
                     </div>
                     <h3 className="text-xl sm:text-2xl font-bold text-white">
-                      Vision-driven
+                      Vision-Driven
                     </h3>
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Here at EncryVia, we construct digital businesses that grow companies, not websites and advertisements. Every plan, line of code, and campaign is customized to help real businesses simplify, secure, and scale.
+                    We build digital assets to grow your company. Every plan, line of code and campaign helps you simplify, secure and scale.
                   </p>
                 </div>
               </motion.div>
@@ -379,11 +417,11 @@ function OurTeam() {
                       <LayoutGrid className="w-5 h-5" />
                     </div>
                     <h3 className="text-xl sm:text-2xl font-bold text-white">
-                      Problem-solving Focus
+                      Problem-Solving Focus
                     </h3>
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    We think technology should solve, not create, problems. That's why EncryVia provides open solutions, secure solutions, and innovative campaigns so your business performs, protects, and thrives.
+                    Technology should solve problems, not add them. We offer clear, secure solutions and well-planned campaigns so your business performs, stays protected and grows.
                   </p>
                 </div>
               </motion.div>
@@ -402,7 +440,7 @@ function OurTeam() {
                     </h3>
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    We combine data-driven precision with human-centered creativity. From cybersecurity threat analysis to ROI-boosting marketing, we build solutions that not only get the job done but get it done better for your business.
+                    We pair data with human-centered creativity. From cybersecurity threat analysis to marketing tied to return on investment, we build solutions designed to do the job well for your business.
                   </p>
                 </div>
               </motion.div>
@@ -421,7 +459,7 @@ function OurTeam() {
                     </h3>
                   </div>
                   <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Rather than an agency, EncryVia is an extension of your team crafting sites, protecting networks, and powering marketing that propels you forward. Transparent. Proactive. Fueled by your success.
+                    EncryVia works as an extension of your team. We build sites, protect networks and run marketing to move you forward. We stay transparent and proactive, and we measure ourselves by your success.
                   </p>
                 </div>
               </motion.div>

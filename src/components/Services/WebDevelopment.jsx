@@ -5,6 +5,7 @@ import { Handshake, Sparkles } from 'lucide-react';
 import web from '../Services/webpage_data.json';
 import sec2 from './sec2.json';
 import SEO from '../SEO';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../../data/siteSchema';
 
 const ConnectNow = lazy(() => import('../Home/ConnectNow'));
 
@@ -81,14 +82,62 @@ const AnimatedSection = ({ children, className = "" }) => (
   </section>
 );
 
+const webDevSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://encryvia.com/services/web-and-app-development#webpage",
+      "url": "https://encryvia.com/services/web-and-app-development",
+      "name": "Web and App Development Company in India | EncryVia",
+      "description": "Custom websites, web apps, mobile apps, AI chatbots, code review and e-commerce, built secure. Talk to EncryVia, a web development company in India.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/services/web-and-app-development#breadcrumb" }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/services/web-and-app-development#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Services", url: "https://encryvia.com/services" },
+      { name: "Web and App Development", url: "https://encryvia.com/services/web-and-app-development" }
+    ]),
+    {
+      "@type": "Service",
+      "@id": "https://encryvia.com/services/web-and-app-development#service",
+      "name": "Web and App Development",
+      "serviceType": "Web and app development",
+      "provider": { "@id": "https://encryvia.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "Custom websites, web apps, mobile apps, AI chatbots, code review and e-commerce, built secure. Talk to EncryVia, a web development company in India.",
+      "url": "https://encryvia.com/services/web-and-app-development",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web and App Development services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom website development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shopify store development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-commerce development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web application development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile app development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI chatbot development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website code review" } }
+        ]
+      }
+    }
+  ]
+};
+
 function WebDevelopment() {
   return (
     <>
       <SEO 
-        title="Web & App Development Services | EncryVia"
-        description="Custom web development, mobile applications, JAMstack speed optimization & eCommerce solutions. 100/100 Lighthouse performance guaranteed."
-        keywords="Web development services India, custom web applications, React development, Next.js agency, full stack development, mobile app development"
+        title="Web and App Development Company in India | EncryVia"
+        description="Custom websites, web apps, mobile apps, AI chatbots, code review and e-commerce, built secure. Talk to EncryVia, a web development company in India."
+        keywords="web development company India, custom website development, web design agency, web app development, mobile app development, AI chatbot development, website code review, code review services, source code review, secure code review, code quality audit, web application code audit, custom chatbot development, conversational AI, customer support chatbot, WhatsApp chatbot development, RAG chatbot, AI chatbot for business, e-commerce development, WordPress development, Shopify store development, responsive website design, secure website development, website security, SEO-friendly website"
         ogUrl="https://encryvia.com/services/web-and-app-development"
+        schema={webDevSchema}
       />
 
       <div className="min-h-screen text-white relative overflow-hidden bg-transparent">
@@ -100,7 +149,7 @@ function WebDevelopment() {
             </h1>
 
             <p className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
-              Web development that works as hard as you do secure, scalable, and engineered for high-performance business growth from day one.
+              Web development built to work as hard as you do. Secure, scalable and engineered for business growth from day one.
             </p>
           </div>
         </section>
@@ -142,14 +191,14 @@ function WebDevelopment() {
                   className="text-base sm:text-lg lg:text-xl leading-8 text-gray-300"
                   variants={textVariants}
                 >
-                  We build powerful, scalable web applications that drive real business results. From custom websites to complex SaaS platforms, our development approach combines cutting-edge technology with user-centered design delivering solutions that perform flawlessly and scale effortlessly.
+                  EncryVia is a web development company in India. We build scalable web applications, from custom websites to complex SaaS platforms. Our web app development and AI chatbot development combine modern technology with user-centered design, so your product performs well and grows with you.
                 </motion.p>
                 <motion.p 
                   className="text-base sm:text-lg lg:text-xl leading-8 text-gray-300"
                   variants={textVariants}
                 >
-                  Every line of code is crafted with security, speed, and future growth in mind.
-                  <span className="text-indigo-400"> We don't just build websites we engineer digital success.</span>
+                  We write every line of code with security, speed and future growth in mind.
+                  <span className="text-indigo-400"> Our goal is a digital product which supports your business for years.</span>
                 </motion.p>
               </motion.div>
             </div>
@@ -171,13 +220,13 @@ function WebDevelopment() {
                 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white"
                 variants={textVariants}
               >
-                Superb Digital Offerings
+                Digital Offerings Built Around Your Needs
               </motion.h3>
               <motion.p 
                 className="text-base sm:text-lg lg:text-xl leading-8 text-gray-300 max-w-4xl mx-auto"
                 variants={textVariants}
               >
-                We play to our strengths: For years we've been ideating, creating and shipping wonderful things on the internet.
+                We play to our strengths. We plan, design, build and ship digital products for growing businesses.
               </motion.p>
             </motion.div>
             
@@ -255,6 +304,15 @@ function WebDevelopment() {
                       {section.description}
                     </motion.p>
 
+                    {section.extraParagraph && (
+                      <motion.p
+                        className="text-base sm:text-lg leading-relaxed text-gray-300"
+                        variants={textVariants}
+                      >
+                        {section.extraParagraph}
+                      </motion.p>
+                    )}
+
                     {section.listTitle && section.items && section.items.length > 0 && (
                       <motion.div
                         className="bg-white/[0.03] hover:bg-white/[0.05] backdrop-blur-xl rounded-2xl p-5 sm:p-6 border border-white/15 hover:border-[rgba(168,85,247,0.5)] space-y-3.5 shadow-xl transition-all duration-300"
@@ -291,7 +349,14 @@ function WebDevelopment() {
         {/* Bottom Compact Connect Now Banner */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-1 sm:mt-2 lg:mt-3 mb-4 sm:mb-6 lg:mb-8">
           <Suspense fallback={null}>
-            <ConnectNow compact />
+            <ConnectNow
+              compact
+              headingPrefix="Let's Plan Your "
+              headingHighlight="Web, App or Chatbot"
+              headingSuffix=" Project"
+              description="Tell us what you want to build. We will review your needs and suggest the right approach and a clear next step."
+              badges={["Initial Consultation", "Responsive Support", "Custom Solutions"]}
+            />
           </Suspense>
         </div>
       </div>

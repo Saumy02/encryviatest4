@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Sparkles } from 'lucide-react';
 import SEO from '../SEO';
+import { LAST_REVIEWED_DATE, buildBreadcrumbSchema } from '../../data/siteSchema';
 
 const ConnectNow = lazy(() => import('../Home/ConnectNow'));
 
@@ -79,14 +80,61 @@ const AnimatedSection = ({ children, className = "" }) => (
   </section>
 );
 
+const cybersecuritySchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://encryvia.com/services/cybersecurity#webpage",
+      "url": "https://encryvia.com/services/cybersecurity",
+      "name": "Cybersecurity Services and Penetration Testing | EncryVia",
+      "description": "Cybersecurity services including penetration testing, cyber security audits, network defense and web application security. Find weak points first.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://encryvia.com/#website" },
+      "about": { "@id": "https://encryvia.com/#organization" },
+      "dateModified": LAST_REVIEWED_DATE,
+      "breadcrumb": { "@id": "https://encryvia.com/services/cybersecurity#breadcrumb" }
+    },
+    buildBreadcrumbSchema("https://encryvia.com/services/cybersecurity#breadcrumb", [
+      { name: "Home", url: "https://encryvia.com/" },
+      { name: "Services", url: "https://encryvia.com/services" },
+      { name: "Cybersecurity", url: "https://encryvia.com/services/cybersecurity" }
+    ]),
+    {
+      "@type": "Service",
+      "@id": "https://encryvia.com/services/cybersecurity#service",
+      "name": "Cybersecurity and Auditing",
+      "serviceType": "Cybersecurity services",
+      "provider": { "@id": "https://encryvia.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "India" },
+      "description": "Cybersecurity services including penetration testing, cyber security audits, network defense and web application security. Find weak points first.",
+      "url": "https://encryvia.com/services/cybersecurity",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Cybersecurity and Auditing services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Penetration testing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vulnerability assessment" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cyber security audit" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website security audit" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Network defense" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web application security" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud security review" } }
+        ]
+      }
+    }
+  ]
+};
+
 const CyberSecurity = () => {
   return (
     <>
       <SEO
-        title="Cybersecurity Services India | EncryVia Security"
-        description="Advanced cybersecurity & threat protection. 24/7 monitoring, penetration testing & network security. 99.9% uptime SLA. Starting ₹22,000."
-        keywords="cybersecurity services India, penetration testing services, network security solutions, 24/7 security monitoring, threat protection services, cybersecurity company India, security audit services"
-        ogUrl="https://encryvia.com/cybersecurity"
+        title="Cybersecurity Services and Penetration Testing | EncryVia"
+        description="Cybersecurity services including penetration testing, cyber security audits, network defense and web application security. Find weak points first."
+        keywords="cybersecurity services, penetration testing, cyber security audit, cybersecurity audit services, IT security audit, website security audit, security risk assessment, web application penetration testing, vulnerability assessment, website security, cloud security, network security, data security, security testing for startups, VAPT"
+        ogUrl="https://encryvia.com/services/cybersecurity"
+        schema={cybersecuritySchema}
       />
 
       <div className="min-h-screen text-white relative overflow-hidden bg-transparent">
@@ -98,7 +146,7 @@ const CyberSecurity = () => {
             </h1>
 
             <p className="mt-4 text-base sm:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
-              Proactive vulnerability audits, penetration testing (WAPT), and 24/7 security monitoring engineered to protect your critical digital assets.
+              Vulnerability audits, web application penetration testing (WAPT) and optional 24/7 monitoring, engineered to protect your critical digital assets.
             </p>
           </div>
         </section>
@@ -138,13 +186,13 @@ const CyberSecurity = () => {
                   className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white"
                   variants={textVariants}
                 >
-                  Confident Cybersecurity, No Compromises
+                  Confident Cybersecurity With Honest Scope
                 </motion.h3>
                 <motion.p
                   className="text-base sm:text-lg lg:text-xl leading-8 text-gray-300"
                   variants={textVariants}
                 >
-                  We don't overpromise or oversimplify. Our cybersecurity offerings are grounded in real-world situations and tested response. From audits to endpoint protection, we protect the infrastructure that keeps your business running.
+                  We do not overpromise or oversimplify. Our cybersecurity services rest on real-world situations and tested response plans. From audits to endpoint protection, we protect the infrastructure which keeps your business running. EncryVia provides cybersecurity services for startups, SMEs and enterprises, from a first security review to ongoing protection.
                 </motion.p>
               </motion.div>
             </div>
@@ -166,28 +214,28 @@ const CyberSecurity = () => {
                 {
                   title: "Audit to Action",
                   icon: "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z",
-                  text: "Security begins with visibility. Each interaction starts with a thorough risk assessment no guesswork. Next, we deploy real-world defenses based on your digital infrastructure, not theory."
+                  text: "Security begins with visibility. Each engagement starts with a risk assessment, so there is no guesswork. We then put defenses in place based on your actual infrastructure, not theory."
                 },
                 {
                   title: "Tech-Agnostic, Risk-Centric",
                   icon: "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4",
-                  text: "Whether you host WordPress or custom cloud stacks, our security is optimized for your unique risk profile. We don't impose tools we select the appropriate ones for your platform, workflows, and threat environment."
+                  text: "Whether you host WordPress or a custom cloud stack, we tune security to your risk profile. We do not impose tools. We select the ones to fit your platform, workflows and threat environment."
                 },
                 {
                   title: "Comprehensive Coverage",
                   icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 4.016A11.955 11.955 0 002 12c0 2.909 1.023 5.669 2.876 7.765L12 22l7.124-2.235A11.955 11.955 0 0022 12c0-2.909-1.023-5.669-2.876-7.765z",
-                  text: "Our solution protects all levels of defense network, data, individuals, and policies. We offer security planning, threat identification, vulnerability patching, and response planning integrated into a single system.",
+                  text: "We protect each layer: network, data, people and policy. Our services include security planning, threat identification, vulnerability patching and response planning, delivered as one system.",
                   features: [
                     "Risk Assessments",
                     "Firewall and Network Hardening",
-                    "Encryption & Secure Storage",
-                    "Staff Awareness & Policy Templates"
+                    "Encryption and Secure Storage",
+                    "Staff Awareness and Policy Templates"
                   ]
                 },
                 {
                   title: "Connected and Vigilant",
                   icon: "M3.055 11H5.06a4.002 4.002 0 013.921 3.491L9 14.5m1.5-.5a.5.5 0 00-1 0v1a.5.5 0 001 0V14zm0-3a.5.5 0 00-1 0v1a.5.5 0 001 0V11zm-4-3a.5.5 0 00-1 0v1a.5.5 0 001 0V8zM3 11a9 9 0 0118 0M3 11v2m18-2v2",
-                  text: "Security is not independent. We integrate threat monitoring with your hosting, email, and other business applications. From real-time alerts to systems that prevent breaches, our protection adapts and evolves with your online presence.",
+                  text: "Security does not work alone. We connect threat monitoring to your hosting, email and business applications. You receive alerts when something looks wrong, and our protection adapts as your online presence grows.",
                   features: [
                     "DNS and Email Security",
                     "Web App Firewall",
@@ -251,12 +299,12 @@ const CyberSecurity = () => {
               imageUrl: "/image/CyberSecurity/Security.webp",
               listTitle: "Testing Methodologies:",
               points: [
-                "Black-box, grey-box, and white-box penetration testing",
-                "OWASP Top 10 web & API exploitation assessments",
-                "Zero-day vulnerability discovery & proof-of-concept validation",
-                "Detailed executive risk summary and developer fix guides"
+                "Black-box, grey-box and white-box penetration testing",
+                "OWASP Top 10 web and API exploitation assessments",
+                "Proof-of-concept validation for confirmed vulnerabilities",
+                "Executive risk summary and developer fix guides"
               ],
-              paragraph: "Simulate real-world cyberattacks before malicious hackers strike. Our certified ethical hackers perform comprehensive penetration testing across web applications, mobile platforms, and internal networks to uncover critical vulnerabilities and deliver actionable remediation roadmaps."
+              paragraph: "Simulate real-world cyberattacks before malicious hackers strike. Our penetration testing and vulnerability assessment cover web applications, mobile platforms and internal networks. Our ethical hackers test each one, then deliver findings with a practical remediation roadmap."
             },
             {
               slug: "network-defense",
@@ -266,27 +314,29 @@ const CyberSecurity = () => {
               imageUrl: "/image/CyberSecurity/Enterprise.webp",
               listTitle: "Defense Capabilities:",
               points: [
-                "Next-Gen Firewall (NGFW) & perimeter hardening",
-                "Zero-Trust Network Access (ZTNA) and segment isolation",
-                "DDoS mitigation and encrypted VPN architectures",
-                "Continuous traffic anomaly monitoring & intrusion prevention"
+                "Next-generation firewall (NGFW) and perimeter hardening",
+                "Zero-trust network access (ZTNA) and network segmentation",
+                "DDoS mitigation planning and encrypted VPN architecture",
+                "Continuous traffic monitoring for unusual activity, with intrusion prevention"
               ],
-              paragraph: "Harden your perimeter and internal corporate networks against unauthorized intrusions, malware, and ransomware. We deploy multi-layered firewall architectures, intrusion detection (IDS/IPS), and zero-trust network access (ZTNA) to safeguard sensitive infrastructure."
+              paragraph: "Harden your perimeter and internal networks against unauthorized access, malware and ransomware. For network security, we set up layered firewall architecture, intrusion detection and prevention (IDS/IPS) and zero-trust network access (ZTNA) to protect sensitive infrastructure."
             },
             {
               slug: "security-audits",
               badge: "COMPLIANCE & GOVERNANCE",
-              title: "Security Audits",
-              imageAlt: "Security Audits & Compliance",
+              title: "Cyber Security Audit and Compliance",
+              imageAlt: "Cyber Security Audit and Compliance",
               imageUrl: "/image/CyberSecurity/Everyday_Protection.webp",
               listTitle: "Audit Scope:",
               points: [
-                "Cloud infrastructure & server hardening audits (AWS, GCP, Azure)",
-                "Regulatory compliance alignment (ISO 27001, SOC 2, CERT-In)",
-                "Employee security hygiene & phishing simulation audits",
-                "Comprehensive vulnerability reporting with severity scoring"
+                "Website security audit for WordPress, Shopify and custom builds",
+                "Cloud security and server hardening audits (AWS, GCP, Azure)",
+                "IT security audit of access controls, user accounts and policies",
+                "Compliance readiness support for ISO 27001, SOC 2 and CERT-In requirements",
+                "Employee security hygiene and phishing simulation exercises",
+                "Security risk assessment with severity scoring and a fix-first list for stronger data security"
               ],
-              paragraph: "Gain complete visibility into your organization's risk posture with end-to-end security audits. We evaluate infrastructure configurations, access policies, data retention practices, and compliance standards to keep your business certified and resilient."
+              paragraph: "Gain clear visibility into your risk posture with an end-to-end cyber security audit. Our cybersecurity audit services review infrastructure configuration, access policies, data retention practices and your compliance position, then list what to fix first. An audit reviews settings, policies and controls against good practice. Penetration testing goes further and tries to exploit weaknesses. Many businesses use both. Our audits support your path to certification. Certification itself comes from an accredited auditor."
             },
             {
               slug: "web-application-security",
@@ -296,12 +346,12 @@ const CyberSecurity = () => {
               imageUrl: "/image/CyberSecurity/Cybersecurity.webp",
               listTitle: "App Security Controls:",
               points: [
-                "Web Application Firewall (WAF) rule tuning & deployment",
-                "Secure code review & dependency vulnerability scanning",
-                "API security, rate limiting, and JWT/OAuth hardening",
-                "Secure session management & data encryption at rest and in transit"
+                "Web application firewall (WAF) rule tuning and deployment",
+                "Secure code review and dependency vulnerability scanning",
+                "API security, rate limiting and JWT/OAuth hardening",
+                "Secure session management and data encryption at rest and in transit"
               ],
-              paragraph: "Bake robust defenses directly into your web applications, APIs, and microservices. We protect customer data, authentication flows, and payment pipelines from SQL injection, cross-site scripting (XSS), CSRF, and broken access controls."
+              paragraph: "Build defenses into your web applications, APIs and microservices. We protect customer data, login flows and payment pipelines from SQL injection, cross-site scripting (XSS), CSRF and broken access control. This website security work supports secure development from the first sprint."
             }
           ].map((section, idx) => (
             <AnimatedSection
@@ -388,7 +438,14 @@ const CyberSecurity = () => {
         {/* Bottom Compact Connect Now Banner */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-1 sm:mt-2 lg:mt-3 mb-4 sm:mb-6 lg:mb-8">
           <Suspense fallback={null}>
-            <ConnectNow compact />
+            <ConnectNow
+              compact
+              headingPrefix="Let's Review "
+              headingHighlight="Your Security"
+              headingSuffix=""
+              description="Tell us what you run, from a WordPress site to a cloud platform. We will suggest the most useful first step, whether a penetration test, an audit or a hardening plan. Startups needing security testing before launch are welcome."
+              badges={["Initial Consultation", "Responsive Support", "Custom Solutions"]}
+            />
           </Suspense>
         </div>
       </div>
