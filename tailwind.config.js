@@ -6,6 +6,40 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        title: ['Roboto', 'sans-serif'],
+        subtitle: ['Nunito', 'sans-serif'],
+        heading: ['Roboto', 'sans-serif'],
+        subheading: ['Nunito', 'sans-serif'],
+        sectionheader: ['Corporative', 'Corporative Sans', 'Montserrat', 'Roboto', 'sans-serif'],
+        body: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+        quote: ['Lora', 'Georgia', 'serif'],
+        serif: ['Lora', 'Georgia', 'serif'],
+        caption: ['Montserrat', 'sans-serif'],
+      },
+      colors: {
+        brand: {
+          purple: '#9d00ff',
+          white: '#ffffff',
+          'dark-purple': '#341539',
+          'light-purple': '#dab1da',
+          'royal-purple': '#6c3baa',
+        },
+        purple: {
+          50: '#f9f2f9',
+          100: '#f0dff0',
+          200: '#dab1da',
+          300: '#c989e8',
+          400: '#b64dff',
+          500: '#9d00ff',
+          600: '#821cd4',
+          700: '#6c3baa',
+          800: '#4f2568',
+          900: '#341539',
+          950: '#1e0a22',
+        },
+      },
       keyframes: {
         // Slow cylinder spin
         'cylinder-spin-slow': {

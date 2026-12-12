@@ -146,12 +146,12 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                   </div>
 
                   {/* Micro Quote */}
-                  <p className="line-clamp-2 italic text-gray-200 text-[9px] leading-tight font-medium">
+                  <p className="font-quote line-clamp-2 italic text-gray-200 text-[9px] leading-tight font-medium">
                     "{card.text}"
                   </p>
 
                   {/* Company Tag */}
-                  <div className="text-[8px] font-bold text-[rgb(168,85,247)] truncate pt-0.5 border-t border-white/10">
+                  <div className="font-caption text-[8px] font-bold text-[rgb(168,85,247)] truncate pt-0.5 border-t border-white/10">
                     {card.company}
                   </div>
                 </div>
@@ -222,7 +222,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                       </div>
 
                       {/* Quote Text */}
-                      <p className="text-base sm:text-lg lg:text-xl text-gray-100 font-medium leading-relaxed italic">
+                      <p className="font-quote text-base sm:text-lg lg:text-xl text-gray-100 font-medium leading-relaxed italic">
                         "{current.quote || current.text}"
                       </p>
 
@@ -236,7 +236,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                             <h4 className="text-base font-bold text-white leading-tight">
                               {current.author || current.name}
                             </h4>
-                            <p className="text-xs text-[rgb(168,85,247)] font-medium">
+                            <p className="font-caption text-xs text-[rgb(168,85,247)] font-medium">
                               {current.role || 'Partner Client'} · <span className="text-gray-300">{current.company || 'Enterprise'}</span>
                             </p>
                           </div>

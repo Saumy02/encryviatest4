@@ -40,7 +40,6 @@ export const ORGANIZATION_SCHEMA = {
     }
   ],
   "sameAs": [
-    "https://x.com/encryvia",
     "https://github.com/EncryVia",
     "https://in.pinterest.com/encryvia/"
   ],

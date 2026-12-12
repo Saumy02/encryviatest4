@@ -6,6 +6,65 @@
 @tailwind utilities;
 
 /* ==========================================================================
+   EncryVia Brand Design Tokens (Fonts & Colors)
+   ========================================================================== */
+:root {
+  /* Brand Fonts */
+  --font-title: 'Roboto', sans-serif;
+  --font-subtitle: 'Nunito', sans-serif;
+  --font-heading: 'Roboto', sans-serif;
+  --font-subheading: 'Nunito', sans-serif;
+  --font-sectionheader: 'Corporative', 'Corporative Sans', 'Montserrat', 'Roboto', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-quote: 'Lora', Georgia, serif;
+  --font-caption: 'Montserrat', sans-serif;
+
+  /* Brand Colors */
+  --brand-purple: #9d00ff;
+  --brand-white: #ffffff;
+  --brand-dark-purple: #341539;
+  --brand-light-purple: #dab1da;
+  --brand-royal-purple: #6c3baa;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-body);
+    color: var(--brand-white);
+  }
+
+  h1 {
+    font-family: var(--font-title);
+  }
+
+  h2 {
+    font-family: var(--font-heading);
+  }
+
+  section h2 {
+    font-family: var(--font-sectionheader);
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-subheading);
+  }
+
+  blockquote,
+  q {
+    font-family: var(--font-quote);
+  }
+
+  figcaption,
+  caption {
+    font-family: var(--font-caption);
+  }
+}
+
+/* ==========================================================================
    Convert All Grey Text to Pure Crisp White Globally
    ========================================================================== */
 .text-gray-100,
@@ -45,7 +104,7 @@ html {
   overflow-x: clip;
   min-height: 100vh;
   position: relative;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  font-family: var(--font-body);
   line-height: 1.6;
 }
 
@@ -132,47 +191,73 @@ html::before {
 }
 
 /* Professional Typography Scale */
+.text-title {
+  font-family: var(--font-title);
+}
+
+.text-subtitle {
+  font-family: var(--font-subtitle);
+}
+
+.text-sectionheader,
+.section-header {
+  font-family: var(--font-sectionheader);
+}
+
+.text-quote {
+  font-family: var(--font-quote);
+}
+
+.text-caption {
+  font-family: var(--font-caption);
+}
+
 .text-hero {
+  font-family: var(--font-title);
   font-size: clamp(2.5rem, 5vw, 4.5rem);
   line-height: 1.1;
   font-weight: 700;
 }
 
 .text-display {
+  font-family: var(--font-title);
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.2;
   font-weight: 700;
 }
 
 .text-heading {
+  font-family: var(--font-heading);
   font-size: clamp(1.5rem, 3vw, 2.5rem);
   line-height: 1.3;
   font-weight: 600;
 }
 
 .text-subheading {
+  font-family: var(--font-subheading);
   font-size: clamp(1.25rem, 2.5vw, 2rem);
   line-height: 1.4;
   font-weight: 500;
 }
 
 .text-body {
+  font-family: var(--font-body);
   font-size: clamp(1rem, 1.5vw, 1.125rem);
   line-height: 1.6;
 }
 
 /* Enhanced Button Styles */
 .btn-primary {
-  @apply bg-indigo-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-indigo-700 transition-all duration-300 transform hover:scale-105 shadow-lg;
+  @apply bg-[#9d00ff] text-[#ffffff] font-semibold px-6 py-3 rounded-lg hover:bg-[#6c3baa] transition-all duration-300 transform hover:scale-105 shadow-lg;
 }
 
 .btn-secondary {
-  @apply bg-transparent border border-white/30 text-white font-semibold px-6 py-3 rounded-lg hover:bg-white hover:text-gray-900 transition-all duration-300 transform hover:scale-105 shadow-lg;
+  @apply bg-transparent border border-[#dab1da]/40 text-[#ffffff] font-semibold px-6 py-3 rounded-lg hover:bg-[#ffffff] hover:text-[#341539] transition-all duration-300 transform hover:scale-105 shadow-lg;
 }
 
 /* Enhanced Card Styles */
 .card-professional {
-  @apply bg-[#0e0720]/80 rounded-2xl p-8 shadow-2xl shadow-purple-950/40 border border-purple-500/25 hover:border-purple-400/60 hover:transform hover:scale-105 transition-all duration-300;
+  @apply bg-[#341539]/80 rounded-2xl p-8 shadow-2xl shadow-[#341539]/50 border border-[#6c3baa]/40 hover:border-[#dab1da]/60 hover:transform hover:scale-105 transition-all duration-300;
 }
 
 /* Enhanced Image Styles */
@@ -182,11 +267,11 @@ html::before {
 
 /* Professional Violet Gradient Backgrounds */
 .gradient-primary {
-  background: linear-gradient(135deg, #070312 0%, #1a0a33 50%, #581c87 100%);
+  background: linear-gradient(135deg, #341539 0%, #6c3baa 55%, #9d00ff 100%);
 }
 
 .gradient-secondary {
-  background: linear-gradient(135deg, #16082e 0%, #070312 50%, #4338ca 100%);
+  background: linear-gradient(135deg, #341539 0%, #1e0a22 50%, #6c3baa 100%);
 }
 
 /* Enhanced Animation Keyframes */
@@ -326,7 +411,7 @@ html::before {
 
 /* Professional Focus States */
 .focus-ring {
-  @apply focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 focus:ring-offset-[#070312];
+  @apply focus:outline-none focus:ring-2 focus:ring-[#9d00ff] focus:ring-offset-2 focus:ring-offset-[#341539];
 }
 
 /* Enhanced Scrollbar */
@@ -335,22 +420,22 @@ html::before {
 }
 
 ::-webkit-scrollbar-track {
-  background: #070312;
+  background: #341539;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #7c3aed;
+  background: #6c3baa;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #9333ea;
+  background: #9d00ff;
 }
 
 /* Professional Selection */
 ::selection {
-  background: rgba(168, 85, 247, 0.4);
-  color: white;
+  background: rgba(157, 0, 255, 0.4);
+  color: #ffffff;
 }
 
 /* Enhanced Loading States */
@@ -371,14 +456,14 @@ html::before {
 
 /* Professional Text Gradients */
 .text-gradient-primary {
-  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  background: linear-gradient(135deg, #dab1da 0%, #9d00ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .text-gradient-secondary {
-  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  background: linear-gradient(135deg, #6c3baa 0%, #dab1da 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -393,7 +478,7 @@ html::before {
 /* Professional Border Gradients */
 .border-gradient {
   border: 2px solid transparent;
-  background: linear-gradient(135deg, #6366f1, #a855f7) border-box;
+  background: linear-gradient(135deg, #6c3baa, #9d00ff) border-box;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
@@ -476,12 +561,22 @@ html::before {
 
 /* Headings with clear vertical rhythm and contrast */
 .blog-article-content h1,
-.blog-article-content h2,
+.blog-article-content h2 {
+  font-family: var(--font-heading);
+  color: var(--brand-white);
+  font-weight: 800;
+  line-height: 1.35;
+  margin-top: 2.75rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
 .blog-article-content h3,
 .blog-article-content h4,
 .blog-article-content h5,
 .blog-article-content h6 {
-  color: #FFFFFF;
+  font-family: var(--font-subheading);
+  color: var(--brand-white);
   font-weight: 800;
   line-height: 1.35;
   margin-top: 2.75rem;
@@ -491,7 +586,7 @@ html::before {
 
 .blog-article-content h1 {
   font-size: 2.25rem;
-  border-bottom: 1px solid rgba(168, 85, 247, 0.3);
+  border-bottom: 1px solid rgba(218, 177, 218, 0.35);
   padding-bottom: 0.75rem;
 }
 
@@ -503,14 +598,14 @@ html::before {
 
 .blog-article-content h3 {
   font-size: 1.5rem;
-  color: #F8FAFC;
+  color: var(--brand-white);
 }
 
 .blog-article-content h4 {
   font-size: 1.25rem;
-  color: #E9D5FF;
-  background: rgba(168, 85, 247, 0.08);
-  border-left: 3px solid #A855F7;
+  color: var(--brand-light-purple);
+  background: rgba(52, 21, 57, 0.45);
+  border-left: 3px solid var(--brand-purple);
   padding: 0.75rem 1rem;
   border-radius: 0 0.5rem 0.5rem 0;
   margin-top: 2.5rem;
@@ -532,7 +627,7 @@ html::before {
 
 /* Interactive Links */
 .blog-article-content a {
-  color: #C084FC;
+  color: var(--brand-light-purple);
   text-decoration: underline;
   text-underline-offset: 4px;
   font-weight: 600;
@@ -540,18 +635,19 @@ html::before {
 }
 
 .blog-article-content a:hover {
-  color: #E9D5FF;
-  text-shadow: 0 0 12px rgba(192, 132, 252, 0.6);
+  color: var(--brand-white);
+  text-shadow: 0 0 12px rgba(157, 0, 255, 0.75);
 }
 
 /* High-Impact Blockquotes */
 .blog-article-content blockquote {
+  font-family: var(--font-quote);
   margin: 2.25rem 0;
   padding: 1.25rem 1.75rem;
-  background: rgba(147, 51, 234, 0.08);
-  border-left: 4px solid #A855F7;
+  background: rgba(52, 21, 57, 0.45);
+  border-left: 4px solid var(--brand-purple);
   border-radius: 0 1rem 1rem 0;
-  color: #F1F5F9;
+  color: var(--brand-white);
   font-style: italic;
   font-size: 1.125rem;
   line-height: 1.8;
@@ -609,9 +705,10 @@ html::before {
 }
 
 .blog-article-content figcaption {
+  font-family: var(--font-caption);
   margin-top: 0.75rem;
   font-size: 0.875rem;
-  color: #94A3B8;
+  color: var(--brand-light-purple);
   font-style: italic;
 }
 
@@ -619,16 +716,16 @@ html::before {
 .blog-article-content pre {
   margin: 2rem 0;
   padding: 1.25rem 1.5rem;
-  background: #0B0F19;
-  border: 1px solid rgba(168, 85, 247, 0.3);
+  background: #1b0b20;
+  border: 1px solid rgba(108, 59, 170, 0.45);
   border-radius: 1rem;
   overflow-x: auto;
   box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.8);
 }
 
 .blog-article-content code {
-  color: #F472B6;
-  background: rgba(147, 51, 234, 0.15);
+  color: var(--brand-light-purple);
+  background: rgba(108, 59, 170, 0.25);
   padding: 0.2rem 0.45rem;
   border-radius: 0.375rem;
   font-size: 0.9em;

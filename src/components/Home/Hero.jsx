@@ -25,7 +25,7 @@ const Hero = () => {
                   </span>
                 </h1>
 
-                <div className="space-y-3 text-base sm:text-lg lg:text-xl font-medium text-gray-300 leading-relaxed text-center lg:text-left">
+                <div className="font-subtitle space-y-3 text-base sm:text-lg lg:text-xl font-medium text-gray-300 leading-relaxed text-center lg:text-left">
                   <p>
                     Most companies hire a web engineer, a security specialist and a digital marketing agency separately, then hope the three work well together.
                   </p>
@@ -74,7 +74,7 @@ const Hero = () => {
                       <Award size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-white tracking-tight">5+ yrs</div>
-                    <div className="text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Industry Experience</div>
+                    <div className="font-caption text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Industry Experience</div>
                   </div>
 
                   {/* Card 2 */}
@@ -83,7 +83,7 @@ const Hero = () => {
                       <ShieldCheck size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-indigo-300 tracking-tight">24/7</div>
-                    <div className="text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Threat Monitoring</div>
+                    <div className="font-caption text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Threat Monitoring</div>
                   </div>
 
                   {/* Card 3 */}
@@ -92,7 +92,7 @@ const Hero = () => {
                       <Sparkles size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-pink-300 tracking-tight">90%</div>
-                    <div className="text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">AI Visibility Improvement</div>
+                    <div className="font-caption text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">AI Visibility Improvement</div>
                   </div>
 
                   {/* Card 4 */}
@@ -101,7 +101,7 @@ const Hero = () => {
                       <Coins size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-emerald-300 tracking-tight">₹2.5L+</div>
-                    <div className="text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Potential ROI Growth</div>
+                    <div className="font-caption text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">Potential ROI Growth</div>
                   </div>
                 </div>
               </div>
