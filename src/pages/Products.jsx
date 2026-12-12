@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Link } from 'react-router-dom';
 import { 
-  Sparkles, ArrowRight, CheckCircle2, X
+  ArrowRight, CheckCircle2, X
 } from 'lucide-react';
 import SEO from '../components/SEO';
 
@@ -189,7 +189,6 @@ const Products = () => {
                   {/* Feature Highlights */}
                   <div className="mb-8">
                     <h4 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[rgb(168,85,247)] mb-4 flex items-center gap-2">
-                      <Sparkles className="w-4 h-4 text-purple-400" />
                       Key Capabilities & Features
                     </h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
@@ -319,7 +318,6 @@ const Products = () => {
 
                 <div className="space-y-4 mb-6">
                   <h4 className="text-xs font-bold text-[rgb(168,85,247)] uppercase tracking-widest flex items-center gap-2">
-                    <Sparkles className="w-3.5 h-3.5 text-purple-400" />
                     Key Capabilities & Features
                   </h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

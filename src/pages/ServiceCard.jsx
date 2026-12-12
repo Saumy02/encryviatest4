@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Sparkles, ArrowUpRight, ChevronDown } from 'lucide-react';
+import { ArrowUpRight, ChevronDown } from 'lucide-react';
 
 const ServiceCard = ({ service, index }) => {
   const [showDetails, setShowDetails] = useState(false);
@@ -11,22 +11,22 @@ const ServiceCard = ({ service, index }) => {
     <div className="relative w-full py-4 sm:py-6 overflow-visible">
       <div className="max-w-7xl mx-auto overflow-visible">
         <div
-          className={`flex flex-col lg:flex-row items-center gap-8 lg:gap-12 overflow-visible ${
+          className={`flex flex-col lg:flex-row items-stretch gap-8 lg:gap-10 overflow-visible ${
             isOdd ? 'lg:flex-row-reverse' : 'lg:flex-row'
           }`}
         >
           {/* Image Column (lg:w-1/2 matching Why Should You Trust Us) */}
-          <div className="lg:w-1/2 flex justify-center items-center w-full p-2 overflow-visible">
+          <div className="lg:w-1/2 flex w-full overflow-visible">
             <Link
               to={service.link || '/services'}
-              className="relative group w-full h-full flex items-center justify-center block"
+              className="relative group w-full h-full min-h-[260px] sm:min-h-[300px] lg:max-h-[380px] flex items-stretch block"
             >
               {/* Ambient Purple Glow */}
               <div className="absolute -inset-2 bg-gradient-to-r from-purple-600 to-indigo-600 rounded-3xl opacity-30 blur-xl group-hover:opacity-55 transition duration-500 pointer-events-none" />
               <img
                 src={service.imageUrl}
                 alt={service.imageAlt || service.title}
-                className="rounded-3xl relative shadow-2xl object-cover border border-white/10 w-full h-full min-h-[340px] sm:min-h-[400px] lg:min-h-[440px] max-h-[500px]"
+                className="rounded-3xl relative shadow-2xl object-cover border border-white/10 w-full h-full"
                 loading="lazy"
                 decoding="async"
                 onError={(e) => {
@@ -39,7 +39,7 @@ const ServiceCard = ({ service, index }) => {
           </div>
 
           {/* Content Column (lg:w-1/2 text-left matching Why Should You Trust Us) */}
-          <div className="lg:w-1/2 text-left space-y-6 w-full">
+          <div className="lg:w-1/2 text-left space-y-5 w-full flex flex-col justify-center">
             <Link to={service.link || '/services'} className="block group">
               <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-left">
                 {service.highlightWord ? (

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Code2, ShieldCheck, Sparkles, Cpu, Lock, TrendingUp, CheckCircle2, Zap, ArrowRight } from 'lucide-react';
+import { Code2, ShieldCheck, Cpu, Lock, TrendingUp, CheckCircle2, Zap, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const serviceNodes = [
@@ -35,7 +35,7 @@ const serviceNodes = [
     title: 'SEO, GEO & AI Marketing',
     subtitle: 'Google + ChatGPT Rank Dominance',
     badge: '+90% AI Visibility Growth',
-    icon: Sparkles,
+    icon: TrendingUp,
     color: 'from-emerald-500/20 via-teal-500/30 to-indigo-600/30',
     borderColor: 'border-emerald-500/40',
     glowColor: 'shadow-emerald-500/30',

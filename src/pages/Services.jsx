@@ -6,7 +6,6 @@ import {
   Code2, 
   ShieldCheck, 
   TrendingUp, 
-  Sparkles, 
   ArrowRight, 
   CheckCircle2, 
   Layers, 
@@ -192,19 +191,19 @@ const Services = () => {
                 {/* Subtle Card Background Glow */}
                 <div className={`absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl ${service.accentColor} opacity-5 blur-3xl pointer-events-none rounded-full transition-opacity duration-500 group-hover:opacity-15`} />
 
-                <div className={`flex flex-col lg:flex-row items-center gap-8 lg:gap-12 ${
+                <div className={`flex flex-col lg:flex-row items-stretch gap-8 lg:gap-10 ${
                   isEven ? 'lg:flex-row-reverse' : 'lg:flex-row'
                 }`}>
                   
                   {/* Service Visual Preview */}
-                  <div className="lg:w-1/2 w-full flex justify-center items-center">
+                  <div className="lg:w-1/2 w-full flex">
                     <Link
                       to={service.link}
                       aria-label={`View details for ${service.title}`}
-                      className="relative block w-full overflow-hidden rounded-2xl group/img"
+                      className="relative block w-full h-full overflow-hidden rounded-2xl group/img"
                     >
                       <div className="absolute -inset-1 bg-gradient-to-r from-purple-600/40 via-indigo-600/30 to-pink-600/40 rounded-2xl blur-md opacity-30 group-hover/img:opacity-70 transition duration-500 pointer-events-none" />
-                      <div className="relative overflow-hidden rounded-2xl border border-white/10 aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3] w-full bg-purple-950/20">
+                      <div className="relative overflow-hidden rounded-2xl border border-white/10 aspect-[16/10] sm:aspect-[16/9] lg:aspect-auto lg:h-full w-full bg-purple-950/20">
                         <img
                           src={service.imageUrl}
                           alt={service.imageAlt}

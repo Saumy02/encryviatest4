@@ -8,7 +8,6 @@ import {
   ShieldCheck, 
   Send, 
   CheckCircle2, 
-  Sparkles, 
   MessageSquare, 
   User, 
   AtSign, 

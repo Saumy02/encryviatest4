@@ -1,11 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, ShieldCheck, Sparkles, Coins, Zap } from 'lucide-react';
+import { Award, ShieldCheck, TrendingUp, Coins, Zap } from 'lucide-react';
 
 const statsData = [
   { value: '5+ yrs', label: 'Industry Experience', icon: Award, color: 'from-purple-400 to-indigo-400' },
   { value: '24/7', label: 'Threat Monitoring', icon: ShieldCheck, color: 'from-indigo-400 to-blue-400' },
-  { value: '90%*', label: 'AI Visibility Improvement', icon: Sparkles, color: 'from-purple-400 to-pink-400' },
+  { value: '90%*', label: 'AI Visibility Improvement', icon: TrendingUp, color: 'from-purple-400 to-pink-400' },
   { value: '₹2.5L+', label: 'Potential ROI Growth', icon: Coins, color: 'from-emerald-400 to-teal-400' },
 ];
 

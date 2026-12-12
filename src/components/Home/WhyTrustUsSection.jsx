@@ -8,15 +8,15 @@ const WhyTrustUsSection = () => (
         Why Should You <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-300 to-pink-400">Trust Us?</span>
       </h2>
 
-      <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
-        <div className="lg:w-1/2 flex justify-center items-center w-full">
-          <div className="relative group w-full h-full flex items-center justify-center">
+      <div className="flex flex-col lg:flex-row items-stretch gap-8 lg:gap-10">
+        <div className="lg:w-1/2 flex w-full">
+          <div className="relative group w-full h-full min-h-[280px] sm:min-h-[340px] flex items-stretch">
             {/* Ambient Purple Glow */}
             <div className="absolute -inset-2 bg-gradient-to-r from-purple-600 to-indigo-600 rounded-3xl opacity-30 blur-xl group-hover:opacity-50 transition duration-500"></div>
             <img
               src="/image/Why Should You Trust Us.webp"
               alt="Handshake - Trust EncryVia"
-              className="rounded-3xl relative shadow-2xl object-cover border border-white/10 w-full h-full min-h-[340px] sm:min-h-[400px] lg:min-h-[440px] max-h-[500px]"
+              className="rounded-3xl relative shadow-2xl object-cover border border-white/10 w-full h-full"
               onError={(e) => {
                 e.currentTarget.onerror = null;
                 e.currentTarget.src =

@@ -1,13 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { 
-  Code2, ShieldCheck, Sparkles, Smartphone, Lock, Rocket, Cloud, Globe, Cpu, CheckCircle2 
+  Code2, ShieldCheck, TrendingUp, Smartphone, Lock, Rocket, Cloud, Globe, Cpu, CheckCircle2 
 } from 'lucide-react';
 
 const serviceTags = [
   { label: 'Website Development', icon: Code2, highlight: 'Web & App' },
   { label: 'Security Audit & WAPT', icon: ShieldCheck, highlight: 'Cybersecurity' },
-  { label: 'SEO & GEO (AI Search)', icon: Sparkles, highlight: 'Search Dominance' },
+  { label: 'SEO & GEO (AI Search)', icon: TrendingUp, highlight: 'Search Dominance' },
   { label: 'Mobile App Development', icon: Smartphone, highlight: 'iOS & Android' },
   { label: 'Penetration Testing', icon: Lock, highlight: 'Zero-Trust' },
   { label: 'PPC & Growth Ads', icon: Rocket, highlight: 'High ROAS' },

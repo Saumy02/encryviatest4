@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Shield, Cpu, Code2, Sparkles, User, Briefcase, Camera } from 'lucide-react';
+import { Shield, Cpu, Code2, User, Briefcase, Camera } from 'lucide-react';
 
 const teamMembers = [
   // Top Row (3 Members)

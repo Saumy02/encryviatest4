@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  Code2, ShieldCheck, Sparkles, Terminal, Activity, Zap, CheckCircle2, 
+  Code2, ShieldCheck, Terminal, Activity, Zap, CheckCircle2, 
   Lock, TrendingUp, Cpu, Flame, Globe, ArrowUpRight, Play, Eye
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -9,7 +9,7 @@ import { Link } from 'react-router-dom';
 const tabs = [
   { id: 'build', label: 'Build', sub: 'Web & App', icon: Code2, color: 'from-purple-500 to-indigo-500' },
   { id: 'secure', label: 'Secure', sub: 'Cybersecurity', icon: ShieldCheck, color: 'from-indigo-500 to-pink-500' },
-  { id: 'grow', label: 'Grow', sub: 'SEO & AI GEO', icon: Sparkles, color: 'from-pink-500 to-emerald-400' },
+  { id: 'grow', label: 'Grow', sub: 'SEO & AI GEO', icon: TrendingUp, color: 'from-pink-500 to-emerald-400' },
 ];
 
 const codeLines = [
@@ -222,7 +222,7 @@ const HeroAestheticShowcase = () => {
               >
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-pink-400 uppercase tracking-widest flex items-center gap-1.5">
-                    <Sparkles size={14} />
+                    <TrendingUp size={14} />
                     <span>SEO & Generative AI (GEO)</span>
                   </span>
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-pink-500/20 text-pink-300 border border-pink-500/30">

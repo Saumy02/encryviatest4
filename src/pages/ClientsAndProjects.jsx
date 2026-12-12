@@ -10,7 +10,6 @@ import {
   ShieldCheck, 
   ShoppingBag, 
   Globe, 
-  Sparkles, 
   ExternalLink,
   Layers,
   ArrowRight,

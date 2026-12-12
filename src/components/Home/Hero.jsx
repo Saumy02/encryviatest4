@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Award, ShieldCheck, Sparkles, Coins } from 'lucide-react';
+import { Award, ShieldCheck, TrendingUp, Coins } from 'lucide-react';
 import HeroGraphicalAnimation from './HeroGraphicalAnimation';
 
 const buttonVariants = {
@@ -89,7 +89,7 @@ const Hero = () => {
                   {/* Card 3 */}
                   <div className="p-2.5 sm:p-3 rounded-xl bg-white/[0.04] border border-white/10 flex flex-col items-center justify-center text-center space-y-1 hover:border-pink-400/40 backdrop-blur-md shadow-md transition-all duration-300">
                     <div className="w-7 h-7 rounded-lg bg-pink-500/20 text-pink-300 flex items-center justify-center border border-pink-500/30">
-                      <Sparkles size={14} />
+                      <TrendingUp size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-pink-300 tracking-tight">90%</div>
                     <div className="font-caption text-[9px] sm:text-[10px] text-gray-300 font-medium leading-tight">AI Visibility Improvement</div>

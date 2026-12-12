@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Sparkles } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 
 const serviceLinks = {
   'Web/App Development': '/services/web-and-app-development',
@@ -133,7 +133,6 @@ const HighlightBanner = ({ slides }) => {
                       transition={{ duration: 0.2 }}
                       className="absolute top-4 px-3 py-1 rounded-full bg-purple-600/90 text-white text-[10px] font-extrabold uppercase tracking-widest border border-purple-400/50 shadow-lg flex items-center space-x-1 pointer-events-none z-20"
                     >
-                      <Sparkles size={12} className="animate-spin" />
                       <span>EXPLORE</span>
                     </motion.div>
                   )}

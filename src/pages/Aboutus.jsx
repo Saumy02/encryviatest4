@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { ShieldCheck, Award, GraduationCap, Building2, CheckCircle2, Handshake, Sparkles, ArrowRight, Users, Layers, TrendingUp, Sliders, GitMerge, FileText, Bot, Check, Lightbulb, LayoutGrid, Cpu } from "lucide-react";
+import { ShieldCheck, Award, GraduationCap, Building2, CheckCircle2, Handshake, ArrowRight, Users, Layers, TrendingUp, Sliders, GitMerge, FileText, Bot, Check, Lightbulb, LayoutGrid, Cpu } from "lucide-react";
 import SEO from "../components/SEO";
 import {
   ORGANIZATION_SCHEMA,
@@ -307,17 +307,17 @@ function OurTeam() {
           {aboutSections.map((section, index) => (
             <AnimatedSection key={index} delay={index * 0.1}>
               <div className="relative">
-                <div className={`flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-14 ${section.reverse ? "lg:flex-row-reverse" : ""}`}>
+                <div className={`flex flex-col lg:flex-row items-stretch justify-between gap-8 lg:gap-10 ${section.reverse ? "lg:flex-row-reverse" : ""}`}>
                   
                   {/* Image Column (Balanced 5/12 width) */}
                   <motion.div 
-                    className="w-full lg:w-5/12 flex justify-center" 
+                    className="w-full lg:w-5/12 flex" 
                     variants={imageVariants} 
                     whileHover={{ scale: 1.01 }}
                   >
-                    <div className="relative w-full max-w-md lg:max-w-full rounded-2xl overflow-hidden shadow-2xl">
+                    <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl">
                       <div className="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-indigo-500/20 rounded-2xl blur-xl -z-10" />
-                      <div className="rounded-2xl border border-purple-400/30 overflow-hidden aspect-[4/3] sm:aspect-square">
+                      <div className="rounded-2xl border border-purple-400/30 overflow-hidden aspect-[4/3] lg:aspect-auto lg:h-full w-full">
                         <img
                           src={section.image}
                           alt={section.imageAlt}
@@ -333,7 +333,7 @@ function OurTeam() {
 
                   {/* Content Column (Balanced 7/12 width) */}
                   <motion.div 
-                    className="w-full lg:w-7/12 space-y-6 text-left" 
+                    className="w-full lg:w-7/12 space-y-5 text-left flex flex-col justify-center" 
                     variants={containerVariants}
                   >
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight tracking-tight">
@@ -347,7 +347,6 @@ function OurTeam() {
                     {section.listTitle && section.items.length > 0 && (
                       <motion.div className="bg-white/[0.03] hover:bg-white/[0.05] backdrop-blur-xl rounded-2xl p-5 sm:p-6 border border-white/15 hover:border-[rgba(168,85,247,0.5)] space-y-3 shadow-xl transition-all duration-300" variants={itemVariants}>
                         <h4 className="text-base sm:text-lg font-bold text-[rgb(168,85,247)] flex items-center gap-2">
-                          <Sparkles size={16} className="text-purple-400" />
                           <span>{section.listTitle}</span>
                         </h4>
                         <ul className="space-y-2.5">

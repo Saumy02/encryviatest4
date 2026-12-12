@@ -1,7 +1,7 @@
 import React, { lazy, Suspense } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Handshake, Sparkles } from 'lucide-react';
+import { Handshake } from 'lucide-react';
 import web from '../Services/webpage_data.json';
 import sec2 from './sec2.json';
 import SEO from '../SEO';
@@ -157,17 +157,17 @@ function WebDevelopment() {
         {/* Main Service Image and Description in One Container */}
         <AnimatedSection className="py-12 md:py-16 px-4 sm:px-6 lg:px-8" delay={0.15}>
           <motion.div 
-            className="max-w-6xl mx-auto"
+            className="max-w-7xl mx-auto"
             variants={containerVariants}
           >
-            <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+            <div className="flex flex-col lg:flex-row items-stretch gap-8 lg:gap-10">
               {/* Main Service Image - Left Side */}
               <motion.div 
-                className="w-full lg:w-1/2 flex justify-center"
+                className="w-full lg:w-1/2 flex"
                 variants={imageVariants}
                 whileHover={{ scale: 1.01 }}
               >
-                <div className="bg-gray-800/50 backdrop-blur-sm rounded-3xl p-3 shadow-2xl w-full aspect-[16/9] flex items-center justify-center overflow-hidden border border-gray-700/50">
+                <div className="bg-gray-800/50 backdrop-blur-sm rounded-3xl p-3 shadow-2xl w-full aspect-[16/10] lg:aspect-auto lg:h-full flex items-center justify-center overflow-hidden border border-gray-700/50">
                   <motion.img
                     src="/image/Web_dev/web_dev_main.webp"
                     alt="Web & App Development Service"
@@ -184,7 +184,7 @@ function WebDevelopment() {
 
               {/* Description - Right Side */}
               <motion.div 
-                className="w-full lg:w-1/2 space-y-6 text-center lg:text-left"
+                className="w-full lg:w-1/2 space-y-5 text-center lg:text-left flex flex-col justify-center"
                 variants={containerVariants}
               >
                 <motion.p 
@@ -262,19 +262,19 @@ function WebDevelopment() {
             <AnimatedSection key={index} delay={0.15 + index * 0.08}>
               <div className="relative">
                 <div
-                  className={`flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-14 ${
+                  className={`flex flex-col lg:flex-row items-stretch justify-between gap-8 lg:gap-10 ${
                     section.reverse ? "lg:flex-row-reverse" : ""
                   }`}
                 >
                   {/* Image Column (Balanced 5/12 width) */}
                   <motion.div
-                    className="w-full lg:w-5/12 flex justify-center"
+                    className="w-full lg:w-5/12 flex"
                     variants={imageVariants}
                     whileHover={{ scale: 1.01 }}
                   >
-                    <div className="relative w-full max-w-md lg:max-w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl group">
+                    <div className="relative w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl group">
                       <div className="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-indigo-500/20 rounded-2xl sm:rounded-3xl blur-xl -z-10" />
-                      <div className="rounded-2xl sm:rounded-3xl border border-purple-400/30 overflow-hidden aspect-[4/3] sm:aspect-square bg-gray-900/40">
+                      <div className="rounded-2xl sm:rounded-3xl border border-purple-400/30 overflow-hidden aspect-[4/3] lg:aspect-auto lg:h-full w-full bg-gray-900/40">
                         <img
                           src={section.image}
                           alt={section.imageAlt}
@@ -290,7 +290,7 @@ function WebDevelopment() {
 
                   {/* Content Column (Balanced 7/12 width) */}
                   <motion.div
-                    className="w-full lg:w-7/12 space-y-6 text-left"
+                    className="w-full lg:w-7/12 space-y-5 text-left flex flex-col justify-center"
                     variants={containerVariants}
                   >
                     <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight tracking-tight">
@@ -319,7 +319,6 @@ function WebDevelopment() {
                         variants={itemVariants}
                       >
                         <h4 className="text-base sm:text-lg font-bold text-[rgb(168,85,247)] flex items-center gap-2">
-                          <Sparkles size={18} className="text-purple-400" />
                           <span>{section.listTitle}</span>
                         </h4>
                         <ul className="space-y-2.5 sm:space-y-3">

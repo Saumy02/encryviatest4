@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Star, Quote, CheckCircle2, Shield, Code2, Sparkles, ShoppingBag, Cpu, Monitor, Zap } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Star, Quote, CheckCircle2, Shield, Code2, ShoppingBag, Cpu, Monitor, Zap, TrendingUp } from 'lucide-react';
 
 const defaultTestimonials = [
   {
@@ -18,7 +18,7 @@ const defaultTestimonials = [
   {
     id: 2,
     category: 'CERTIFICATION & COMPLIANCE',
-    icon: Sparkles,
+    icon: CheckCircle2,
     quote: "EncryVia's automated credential verification and secure cloud architecture allowed us to scale digital certifications with absolute trust and 100% verifiability.",
     author: "Dhruv",
     role: "Founder",
@@ -54,7 +54,7 @@ const defaultTestimonials = [
   {
     id: 5,
     category: 'E-COMMERCE & GROWTH',
-    icon: Sparkles,
+    icon: TrendingUp,
     quote: "EncryVia transformed our entire web ecosystem and search visibility through Generative Engine Optimization (GEO). Our e-commerce client conversions and speed scores reached top tier instantly.",
     author: "Managing Director",
     role: "Growth & E-Com Lead",

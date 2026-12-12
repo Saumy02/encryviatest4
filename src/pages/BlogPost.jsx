@@ -3,7 +3,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   ArrowLeft, Calendar, Clock, User, Share2, Check, ExternalLink, 
-  Sparkles, BookOpen, ChevronRight, MessageSquare, ArrowRight, ShieldCheck
+  BookOpen, ChevronRight, MessageSquare, ArrowRight, ShieldCheck
 } from 'lucide-react';
 import SEO from '../components/SEO';
 import fallbackPosts from '../data/mediumPosts.json';

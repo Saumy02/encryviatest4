@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 import { 
-  Code2, Sparkles, Lock, CheckCircle2, TrendingUp, 
+  Code2, Lock, CheckCircle2, TrendingUp, 
   ChevronLeft, ChevronRight, Zap, ShieldCheck, Cpu
 } from "lucide-react";
 import shield3d from "/image/shield_3d.webp";
@@ -257,7 +257,7 @@ const SeoGrowthCard = ({ isActive, isMobile = false }) => (
       <div className="flex items-center justify-between gap-1.5 mb-1.5">
         <div className="flex items-center gap-1.5 min-w-0">
           <div className="w-5 h-5 rounded-md bg-rose-500/20 text-rose-300 border border-rose-400/30 flex items-center justify-center flex-shrink-0">
-            <Sparkles size={12} />
+            <TrendingUp size={12} />
           </div>
           <span className="text-[7.5px] font-mono font-bold tracking-widest text-rose-400 uppercase truncate">
             NODE 02 // GROW

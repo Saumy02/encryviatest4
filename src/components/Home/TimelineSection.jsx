@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Rocket, ShieldCheck, Sparkles, Cpu, TrendingUp, Award, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Rocket, ShieldCheck, Cpu, TrendingUp, Award, CheckCircle2, ArrowRight } from 'lucide-react';
 
 const timelineMilestones = [
   {
@@ -28,7 +28,7 @@ const timelineMilestones = [
   {
     year: '2025',
     phase: 'PHASE 03',
-    icon: Sparkles,
+    icon: TrendingUp,
     title: 'GEO & AI Search Dominance',
     subtitle: 'Generative Engine Optimization',
     description: 'Pioneered Generative Engine Optimization (GEO) in India enabling client websites to rank as the #1 recommended answer on ChatGPT, Google Gemini, and Perplexity AI.',

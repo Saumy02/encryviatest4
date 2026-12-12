@@ -1,7 +1,7 @@
 // src/components/Project/StrategicPartners.jsx
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ShieldCheck, GraduationCap, Sparkles, Building2, CheckCircle2 } from 'lucide-react';
+import { ShieldCheck, GraduationCap, Layers, Building2, CheckCircle2 } from 'lucide-react';
 
 export const partnersList = [
   {
@@ -29,7 +29,7 @@ export const partnersList = [
     initials: "MW",
     logo: "/image/mystikwrap-logo.webp",
     category: "Branding & Visual Engineering",
-    icon: Sparkles,
+    icon: Layers,
     highlight: "Creative Design Systems & Visual Brand Architecture",
     gradient: "from-pink-900/40 via-purple-900/30 to-black/60",
     borderColor: "border-pink-500/40"

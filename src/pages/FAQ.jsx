@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Link, useLocation } from 'react-router-dom';
 import { 
-  Search, ChevronDown, HelpCircle, Shield, Code, TrendingUp, Sparkles, 
+  Search, ChevronDown, HelpCircle, Shield, Code, TrendingUp, 
   Rocket, ArrowRight, CheckCircle2, Phone, Copy, Check
 } from 'lucide-react';
 import SEO from '../components/SEO';
@@ -437,7 +437,6 @@ const FAQ = () => {
           <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-r from-purple-950/60 via-indigo-950/80 to-slate-950/90 border border-purple-500/30 p-8 sm:p-10 backdrop-blur-2xl shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-2 text-center md:text-left">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-purple-500/20 text-[rgb(168,85,247)] text-xs font-bold border border-purple-500/30">
-                <Sparkles size={14} className="text-purple-400" />
                 <span>Ready to execute?</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-white">

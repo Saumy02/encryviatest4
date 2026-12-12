@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Code, ShieldCheck, Sparkles, Terminal, Activity, Lock, TrendingUp, CheckCircle, Cpu, Radio } from 'lucide-react';
+import { Code, ShieldCheck, Terminal, Activity, Lock, TrendingUp, CheckCircle, Cpu, Radio } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const codeSnippets = [
@@ -158,7 +158,7 @@ const HeroServicesVisual3D = () => {
             >
               <div className="flex items-center justify-between">
                 <div className="p-2 rounded-xl bg-pink-500/20 text-pink-400 group-hover:bg-pink-500 group-hover:text-white transition">
-                  <Sparkles size={18} />
+                  <TrendingUp size={18} />
                 </div>
                 <span className="text-[10px] font-bold text-pink-300 bg-pink-500/10 px-2 py-0.5 rounded-full border border-pink-500/20">
                   +90% AI TRAFFIC
