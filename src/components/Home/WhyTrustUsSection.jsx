@@ -29,8 +29,8 @@ const WhyTrustUsSection = () => (
         <div className="lg:w-1/2 text-center lg:text-left space-y-6">
           <ul className="list-none space-y-4 text-gray-200 text-base sm:text-lg leading-relaxed text-left">
             <li className="flex items-start gap-3.5">
-              <div className="w-9 h-9 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center flex-shrink-0 text-[rgb(168,85,247)] shadow-[0_0_12px_rgba(168,85,247,0.25)] mt-0.5">
-                <ShieldCheck size={20} className="text-[rgb(168,85,247)]" />
+              <div className="w-9 h-9 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center flex-shrink-0 text-purple-300 shadow-[0_0_12px_rgba(168,85,247,0.25)] mt-0.5">
+                <ShieldCheck size={20} className="text-purple-300" />
               </div>
               <span className="pt-0.5">
                 We are a hands-on digital team. We help companies grow online with secure platforms and practical advertising, and each strategy rests on data. Our SEO services and paid advertising services fit real budgets and real timelines.

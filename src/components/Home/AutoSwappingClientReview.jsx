@@ -151,7 +151,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                   </p>
 
                   {/* Company Tag */}
-                  <div className="font-caption text-[8px] font-bold text-[rgb(168,85,247)] truncate pt-0.5 border-t border-white/10">
+                  <div className="font-caption text-[8px] font-bold text-purple-300 truncate pt-0.5 border-t border-white/10">
                     {card.company}
                   </div>
                 </div>
@@ -183,7 +183,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                 <button
                   onClick={prevSlide}
                   aria-label="Previous testimonial"
-                  className="hidden sm:flex absolute -left-2 sm:left-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-950/90 border border-purple-500/50 text-[rgb(168,85,247)] hover:text-white hover:bg-purple-600 hover:border-purple-400 items-center justify-center transition-all duration-300 shadow-2xl backdrop-blur-xl hover:scale-110 active:scale-95"
+                  className="hidden sm:flex absolute -left-2 sm:left-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-950/90 border border-purple-500/50 text-purple-300 hover:text-white hover:bg-purple-600 hover:border-purple-400 items-center justify-center transition-all duration-300 shadow-2xl backdrop-blur-xl hover:scale-110 active:scale-95"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -191,7 +191,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                 <button
                   onClick={nextSlide}
                   aria-label="Next testimonial"
-                  className="hidden sm:flex absolute -right-2 sm:right-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-950/90 border border-purple-500/50 text-[rgb(168,85,247)] hover:text-white hover:bg-purple-600 hover:border-purple-400 items-center justify-center transition-all duration-300 shadow-2xl backdrop-blur-xl hover:scale-110 active:scale-95"
+                  className="hidden sm:flex absolute -right-2 sm:right-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-950/90 border border-purple-500/50 text-purple-300 hover:text-white hover:bg-purple-600 hover:border-purple-400 items-center justify-center transition-all duration-300 shadow-2xl backdrop-blur-xl hover:scale-110 active:scale-95"
                 >
                   <ChevronRight size={22} />
                 </button>
@@ -213,12 +213,12 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                       className="space-y-4 relative z-10"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30 flex items-center gap-1.5 backdrop-blur-md">
+                        <span className="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-purple-500/20 text-purple-300 border border-purple-500/30 flex items-center gap-1.5 backdrop-blur-md">
                           <IconComponent size={14} />
                           <span>{current.category || 'CLIENT SUCCESS'}</span>
                         </span>
 
-                        <Quote size={32} className="text-[rgb(168,85,247)]/50" />
+                        <Quote size={32} className="text-purple-300/50" />
                       </div>
 
                       {/* Quote Text */}
@@ -236,7 +236,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                             <h4 className="text-base font-bold text-white leading-tight">
                               {current.author || current.name}
                             </h4>
-                            <p className="font-caption text-xs text-[rgb(168,85,247)] font-medium">
+                            <p className="font-caption text-xs text-purple-300 font-medium">
                               {current.role || 'Partner Client'} · <span className="text-gray-300">{current.company || 'Enterprise'}</span>
                             </p>
                           </div>
@@ -266,7 +266,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                 <button
                   onClick={prevSlide}
                   aria-label="Previous testimonial"
-                  className="sm:hidden w-10 h-10 rounded-full bg-slate-950/90 border border-purple-500/50 text-[rgb(168,85,247)] hover:text-white hover:bg-purple-600 flex items-center justify-center shadow-lg active:scale-95 transition-all"
+                  className="sm:hidden w-10 h-10 rounded-full bg-slate-950/90 border border-purple-500/50 text-purple-300 hover:text-white hover:bg-purple-600 flex items-center justify-center shadow-lg active:scale-95 transition-all"
                 >
                   <ChevronLeft size={20} />
                 </button>
@@ -291,7 +291,7 @@ const AutoSwappingClientReview = ({ testimonials = defaultTestimonials }) => {
                 <button
                   onClick={nextSlide}
                   aria-label="Next testimonial"
-                  className="sm:hidden w-10 h-10 rounded-full bg-slate-950/90 border border-purple-500/50 text-[rgb(168,85,247)] hover:text-white hover:bg-purple-600 flex items-center justify-center shadow-lg active:scale-95 transition-all"
+                  className="sm:hidden w-10 h-10 rounded-full bg-slate-950/90 border border-purple-500/50 text-purple-300 hover:text-white hover:bg-purple-600 flex items-center justify-center shadow-lg active:scale-95 transition-all"
                 >
                   <ChevronRight size={20} />
                 </button>

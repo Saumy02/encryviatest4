@@ -116,14 +116,14 @@ const ClientsSection = () => {
                   </div>
                 )}
 
-                <span className="text-[10px] font-bold text-[rgb(168,85,247)] bg-purple-500/15 border border-purple-500/25 px-2.5 py-1 rounded-full uppercase tracking-wider">
+                <span className="text-[10px] font-bold text-purple-300 bg-purple-500/15 border border-purple-500/25 px-2.5 py-1 rounded-full uppercase tracking-wider">
                   {client.tag}
                 </span>
               </div>
 
               {/* Center: Client Name & Role */}
               <div className="my-1">
-                <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[rgb(168,85,247)] transition-colors truncate">
+                <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-purple-300 transition-colors truncate">
                   {client.name}
                 </h4>
                 <p className="text-xs text-gray-400 font-medium line-clamp-1 mt-0.5">

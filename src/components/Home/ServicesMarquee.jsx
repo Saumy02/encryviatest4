@@ -20,10 +20,10 @@ const ServicesMarquee = () => {
   const marqueeItems = [...serviceTags, ...serviceTags, ...serviceTags];
 
   return (
-    <div className="w-full overflow-hidden bg-black/70 border-y border-purple-500/30 py-4 relative backdrop-blur-md shadow-2xl z-20">
+    <div className="w-full overflow-hidden bg-[#090314]/80 border-y border-purple-500/30 py-4 relative backdrop-blur-md shadow-2xl z-20">
       {/* Left/Right Edge Fade Overlays */}
-      <div className="absolute left-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-r from-black via-black/80 to-transparent z-10 pointer-events-none" />
-      <div className="absolute right-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-l from-black via-black/80 to-transparent z-10 pointer-events-none" />
+      <div className="absolute left-0 top-0 bottom-0 w-6 sm:w-20 bg-gradient-to-r from-[#090314] via-[#090314]/70 to-transparent z-10 pointer-events-none" />
+      <div className="absolute right-0 top-0 bottom-0 w-6 sm:w-20 bg-gradient-to-l from-[#090314] via-[#090314]/70 to-transparent z-10 pointer-events-none" />
 
       {/* Moving Marquee Track */}
       <motion.div
@@ -44,16 +44,16 @@ const ServicesMarquee = () => {
               key={idx}
               className="inline-flex items-center space-x-3 px-4 py-2 rounded-2xl bg-white/5 border border-white/10 hover:border-purple-500/40 transition-all duration-300 group cursor-default"
             >
-              <div className="w-7 h-7 rounded-xl bg-purple-500/20 text-[rgb(168,85,247)] flex items-center justify-center group-hover:scale-110 transition-transform">
+              <div className="w-7 h-7 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center group-hover:scale-110 transition-transform">
                 <Icon size={16} />
               </div>
               <span className="text-sm sm:text-base font-bold text-white tracking-wide">
                 {item.label}
               </span>
-              <span className="px-2 py-0.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30">
+              <span className="px-2 py-0.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider bg-purple-500/25 text-purple-200 border border-purple-400/40">
                 {item.highlight}
               </span>
-              <span className="text-[rgb(168,85,247)]/40 font-bold ml-2">•</span>
+              <span className="text-purple-300/60 font-bold ml-2">•</span>
             </div>
           );
         })}

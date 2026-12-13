@@ -74,7 +74,7 @@ const HeroServicesVisual3D = () => {
 
             {/* Inner Core Shield Box */}
             <div className="w-full h-full rounded-full bg-black/80 backdrop-blur-md flex flex-col items-center justify-center relative z-10 border border-white/20 p-2">
-              <ShieldCheck className="w-10 h-10 sm:w-14 sm:h-14 text-[rgb(168,85,247)] drop-shadow-[0_0_15px_rgba(168,85,247,0.8)] animate-pulse" />
+              <ShieldCheck className="w-10 h-10 sm:w-14 sm:h-14 text-purple-300 drop-shadow-[0_0_15px_rgba(168,85,247,0.8)] animate-pulse" />
               <span className="text-[10px] sm:text-xs font-bold text-white tracking-widest uppercase mt-1">
                 ENCRYVIA CORE
               </span>
@@ -105,18 +105,18 @@ const HeroServicesVisual3D = () => {
               className="p-4 rounded-2xl bg-black/70 border border-purple-500/40 hover:border-purple-400 backdrop-blur-xl shadow-xl shadow-purple-950/40 space-y-2 group transition-all"
             >
               <div className="flex items-center justify-between">
-                <div className="p-2 rounded-xl bg-purple-500/20 text-[rgb(168,85,247)] group-hover:bg-purple-500 group-hover:text-white transition">
+                <div className="p-2 rounded-xl bg-purple-500/20 text-purple-300 group-hover:bg-purple-500 group-hover:text-white transition">
                   <Code size={18} />
                 </div>
-                <span className="text-[10px] font-bold text-[rgb(168,85,247)] bg-purple-500/10 px-2 py-0.5 rounded-full border border-purple-500/20">
+                <span className="text-[10px] font-bold text-purple-300 bg-purple-500/10 px-2 py-0.5 rounded-full border border-purple-500/20">
                   SPEED 100/100
                 </span>
               </div>
-              <h4 className="text-sm font-bold text-white group-hover:text-[rgb(168,85,247)] transition">
+              <h4 className="text-sm font-bold text-white group-hover:text-purple-300 transition">
                 Web & App Dev
               </h4>
               <div className="flex items-center space-x-1 font-mono text-[10px] text-gray-300 bg-black/50 p-1.5 rounded-lg border border-white/5 overflow-hidden">
-                <Terminal size={12} className="text-[rgb(168,85,247)] flex-shrink-0" />
+                <Terminal size={12} className="text-purple-300 flex-shrink-0" />
                 <span className="truncate">React · Next.js · Node</span>
               </div>
             </motion.div>
@@ -179,7 +179,7 @@ const HeroServicesVisual3D = () => {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="w-full p-3 rounded-2xl bg-black/80 border border-purple-500/30 font-mono text-xs text-[rgb(168,85,247)] flex items-center justify-between shadow-lg backdrop-blur-md"
+          className="w-full p-3 rounded-2xl bg-black/80 border border-purple-500/30 font-mono text-xs text-purple-300 flex items-center justify-between shadow-lg backdrop-blur-md"
         >
           <div className="flex items-center space-x-2 truncate">
             <span className="w-2.5 h-2.5 rounded-full bg-purple-500 animate-pulse flex-shrink-0" />

@@ -59,7 +59,7 @@ const StatsBanner = () => {
                 whileHover={{ y: -6, scale: 1.03 }}
                 className="p-5 sm:p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-purple-500/40 transition-all duration-300 flex flex-col items-center justify-between group shadow-lg"
               >
-                <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-[rgb(168,85,247)] flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-purple-500 group-hover:text-white transition-all">
+                <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center mb-3 group-hover:scale-110 group-hover:bg-purple-500 group-hover:text-white transition-all">
                   <Icon size={20} />
                 </div>
 

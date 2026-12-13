@@ -13,7 +13,7 @@ const tabs = [
 ];
 
 const codeLines = [
-  { text: '// EncryVia Core Engine Initialized', color: 'text-[rgb(168,85,247)] font-semibold' },
+  { text: '// EncryVia Core Engine Initialized', color: 'text-purple-300 font-semibold' },
   { text: 'const platform = await EncryVia.build({', color: 'text-white' },
   { text: '  framework: "Next.js 15 & React 19",', color: 'text-emerald-300' },
   { text: '  security: "Zero-Trust AES-256 WAPT",', color: 'text-indigo-300' },
@@ -119,11 +119,11 @@ const HeroAestheticShowcase = () => {
                 className="space-y-4"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-[rgb(168,85,247)] uppercase tracking-widest flex items-center gap-1.5">
+                  <span className="text-xs font-bold text-purple-300 uppercase tracking-widest flex items-center gap-1.5">
                     <Code2 size={14} />
                     <span>Web & App Engineering</span>
                   </span>
-                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30">
+                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-purple-500/20 text-purple-300 border border-purple-500/30">
                     ⚡ LIGHTHOUSE 100/100
                   </span>
                 </div>
@@ -146,7 +146,7 @@ const HeroAestheticShowcase = () => {
                 {/* Tech Badges */}
                 <div className="flex flex-wrap gap-2 pt-2">
                   {['React 19', 'Next.js', 'Node.js', 'Tailwind', 'Cloud Edge'].map((t, idx) => (
-                    <span key={idx} className="px-2.5 py-1 rounded-lg bg-purple-950/40 text-[rgb(168,85,247)] text-[11px] font-semibold border border-purple-500/20">
+                    <span key={idx} className="px-2.5 py-1 rounded-lg bg-purple-950/40 text-purple-300 text-[11px] font-semibold border border-purple-500/20">
                       {t}
                     </span>
                   ))}
@@ -267,7 +267,7 @@ const HeroAestheticShowcase = () => {
           {/* Footer CTA Line */}
           <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
             <span className="text-gray-400 font-medium">Build, Secure, Grow in 1 Package</span>
-            <Link to="/services" className="text-[rgb(168,85,247)] font-bold hover:text-white flex items-center space-x-1">
+            <Link to="/services" className="text-purple-300 font-bold hover:text-white flex items-center space-x-1">
               <span>View Full Suite</span>
               <ArrowUpRight size={14} />
             </Link>

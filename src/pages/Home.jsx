@@ -8,12 +8,7 @@ import {
   buildBreadcrumbSchema
 } from '../data/siteSchema';
 
-// Lazy-loaded components with error handling
-const Hero = lazy(() => 
-  import('../components/Home/Hero').catch(() => ({
-    default: () => <div className="text-white text-center py-20">Failed to load Hero component</div>
-  }))
-);
+import Hero from '../components/Home/Hero';
 
 const ServicesMarquee = lazy(() => 
   import('../components/Home/ServicesMarquee').catch(() => ({
@@ -74,16 +69,6 @@ const NewsletterSubscribe = lazy(() =>
 import testimonials from '../data/testimonials.json';
 import services from '../components/Home/services.json';
 import slides from '../components/Home/slides.json';
-
-// Loader fallback
-const Loader = ({ height = "50vh" }) => (
-  <div className={`min-h-[${height}] flex items-center justify-center`}>
-    <div className="flex flex-col items-center space-y-4">
-      <div className="w-12 h-12 border-4 border-purple-500 border-t-transparent rounded-full animate-spin" />
-      <p className="text-gray-400 text-lg">Loading...</p>
-    </div>
-  </div>
-);
 
 const ErrorFallback = ({ error, resetErrorBoundary }) => (
   <div className="min-h-[50vh] flex items-center justify-center">
@@ -152,11 +137,9 @@ const Home = () => {
 
       <div className="min-h-screen bg-transparent overflow-x-clip">
         {/* 1. Hero Section */}
-        <AnimatedSection className="pt-0 pb-4 sm:pb-6 lg:pb-8 flex items-center justify-center">
-          <Suspense fallback={<Loader />}>
-            <Hero />
-          </Suspense>
-        </AnimatedSection>
+        <section className="pt-0 pb-4 sm:pb-6 lg:pb-8 flex items-center justify-center">
+          <Hero />
+        </section>
 
         {/* 2. Moving Ticker Marquee Stripe */}
         <div className="relative z-30 my-6 sm:my-8">

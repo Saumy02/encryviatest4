@@ -166,10 +166,10 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
       {/* Header Row: Node ID + Speed Gauge */}
       <div className="flex items-center justify-between gap-1.5 mb-1.5">
         <div className="flex items-center gap-1.5 min-w-0">
-          <div className="w-5 h-5 rounded-md bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-400/30 flex items-center justify-center flex-shrink-0">
+          <div className="w-5 h-5 rounded-md bg-purple-500/20 text-purple-300 border border-purple-400/30 flex items-center justify-center flex-shrink-0">
             <Code2 size={12} />
           </div>
-          <span className="text-[7.5px] font-mono font-bold tracking-widest text-[rgb(168,85,247)] uppercase truncate">
+          <span className="text-[7.5px] font-mono font-bold tracking-widest text-purple-300 uppercase truncate">
             NODE 01 // BUILD
           </span>
         </div>
@@ -186,7 +186,7 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
       </h4>
 
       {/* Modern Developer Terminal / IDE Console */}
-      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col space-y-1.5 overflow-hidden shadow-inner">
+      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col justify-between overflow-hidden shadow-inner h-[88px] sm:h-[92px]">
         {/* Terminal Titlebar */}
         <div className="flex items-center justify-between border-b border-white/[0.06] pb-1">
           <div className="flex items-center space-x-1">
@@ -195,7 +195,7 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500/80" />
           </div>
           <div className="flex items-center gap-1">
-            <span className="text-[7.5px] font-mono text-[rgb(168,85,247)] font-semibold">
+            <span className="text-[7.5px] font-mono text-purple-300 font-semibold">
               AppEngine.tsx
             </span>
             <span className="text-[6.5px] font-mono px-1 rounded bg-white/[0.06] text-white/50">
@@ -207,7 +207,7 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
         {/* Monospace Command & Edge Deploy Status */}
         <div className="font-mono text-[8px] sm:text-[8.5px] space-y-0.5">
           <div className="flex items-center gap-1.5 truncate">
-            <span className="text-[rgb(168,85,247)] font-bold">$</span>
+            <span className="text-purple-300 font-bold">$</span>
             <span className="text-white/90 font-medium">vite build --prod</span>
           </div>
           <div className="flex items-center gap-1.5 text-emerald-400 font-semibold truncate">
@@ -217,14 +217,14 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
         </div>
 
         {/* Tech Stack Chips */}
-        <div className="flex items-center justify-between pt-0.5 gap-1 text-[7px] sm:text-[7.5px] font-mono">
-          <span className="px-1.5 py-0.5 rounded bg-purple-950/50 border border-purple-500/20 text-[rgb(168,85,247)]">
+        <div className="flex items-center justify-between pt-0.5 gap-1 text-[6.5px] sm:text-[7.5px] font-mono whitespace-nowrap">
+          <span className="px-1.5 py-0.5 rounded bg-purple-950/60 border border-purple-400/30 text-purple-200">
             React 19
           </span>
-          <span className="px-1.5 py-0.5 rounded bg-purple-950/50 border border-purple-500/20 text-[rgb(168,85,247)]">
+          <span className="px-1.5 py-0.5 rounded bg-purple-950/60 border border-purple-400/30 text-purple-200">
             Vite PWA
           </span>
-          <span className="px-1.5 py-0.5 rounded bg-emerald-950/40 border border-emerald-500/20 text-emerald-300 font-medium">
+          <span className="px-1.5 py-0.5 rounded bg-emerald-950/50 border border-emerald-500/30 text-emerald-300 font-medium">
             Edge SSR
           </span>
         </div>
@@ -236,7 +236,7 @@ const WebEngineeringCard = ({ isActive, isMobile = false }) => (
           <Zap size={8} className="text-amber-400" />
           Sub-second TTFB
         </span>
-        <span className="text-[rgb(168,85,247)]/80">0ms Hydration</span>
+        <span className="text-purple-300/80">0ms Hydration</span>
       </div>
     </div>
   </div>
@@ -276,7 +276,7 @@ const SeoGrowthCard = ({ isActive, isMobile = false }) => (
       </h4>
 
       {/* Generative Engine Optimization (GEO) Visual Benchmark */}
-      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col justify-between overflow-hidden shadow-inner h-[82px] sm:h-[88px]">
+      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col justify-between overflow-hidden shadow-inner h-[88px] sm:h-[92px]">
         {/* Top benchmark status */}
         <div className="relative z-10 flex items-center justify-between text-[7px] font-mono text-white/50 border-b border-white/[0.06] pb-1">
           <span>AI Search Visibility</span>
@@ -374,7 +374,7 @@ const CybersecurityCard = ({ isActive, isMobile = false }) => (
       </h4>
 
       {/* Modern Developer Terminal / Sentinel Security Console */}
-      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col space-y-1.5 overflow-hidden shadow-inner">
+      <div className="relative w-full rounded-xl bg-black/90 border border-white/[0.08] p-2 sm:p-2.5 flex flex-col justify-between overflow-hidden shadow-inner h-[88px] sm:h-[92px]">
         {/* Animated Scanner Laser Sweep */}
         <motion.div
           animate={{ x: ["-100%", "200%"] }}
@@ -412,7 +412,7 @@ const CybersecurityCard = ({ isActive, isMobile = false }) => (
         </div>
 
         {/* Tech Stack Chips */}
-        <div className="relative z-10 flex items-center justify-between pt-0.5 gap-1 text-[7px] sm:text-[7.5px] font-mono">
+        <div className="relative z-10 flex items-center justify-between pt-0.5 gap-1 text-[6.5px] sm:text-[7.5px] font-mono whitespace-nowrap">
           <span className="px-1.5 py-0.5 rounded bg-emerald-950/50 border border-emerald-500/20 text-emerald-300">
             OWASP Top 10
           </span>
@@ -496,7 +496,7 @@ const EngineCore = ({ activeNode, setActiveNode, isCompact = false }) => {
           {/* Top Status Pill: System Online */}
           <div className="relative z-20 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 border border-purple-400/35 backdrop-blur-md shadow-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-[7px] sm:text-[7.5px] font-mono font-bold text-[rgb(168,85,247)] tracking-wider">
+            <span className="text-[7px] sm:text-[7.5px] font-mono font-bold text-purple-300 tracking-wider">
               ENCRYVIA
             </span>
           </div>
@@ -540,7 +540,7 @@ const EngineCore = ({ activeNode, setActiveNode, isCompact = false }) => {
           onClick={() => setActiveNode(0)}
           className={`px-3 py-1 rounded-full text-[8px] sm:text-[8.5px] font-mono font-bold tracking-wider transition-all duration-300 flex items-center gap-1.5 ${
             activeNode === 0 
-              ? "bg-purple-500/25 border border-purple-400/60 text-[rgb(168,85,247)] shadow-[0_0_12px_rgba(168,85,247,0.35)] scale-105" 
+              ? "bg-purple-500/25 border border-purple-400/60 text-purple-300 shadow-[0_0_12px_rgba(168,85,247,0.35)] scale-105" 
               : "text-white/60 hover:text-white hover:bg-white/[0.04]"
           }`}
         >
@@ -718,14 +718,14 @@ const HeroGraphicalAnimation = () => {
         </div>
 
         {/* 3. Mobile Active Satellite Showcase Card */}
-        <div className="w-full max-w-[340px] sm:max-w-md mx-auto relative z-30">
+        <div className="w-full max-w-[340px] sm:max-w-md mx-auto relative z-30 h-[196px] sm:h-[206px] flex items-center">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeNode}
-              initial={{ opacity: 0, y: 14, scale: 0.98 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: -14, scale: 0.98 }}
-              transition={{ duration: 0.35, ease: "easeOut" }}
+              initial={{ opacity: 0, scale: 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.98 }}
+              transition={{ duration: 0.25, ease: "easeOut" }}
               className="w-full"
             >
               {activeNode === 0 && <WebEngineeringCard isActive={true} isMobile={true} />}

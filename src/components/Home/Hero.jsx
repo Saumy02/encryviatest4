@@ -29,11 +29,11 @@ const Hero = () => {
                   <p>
                     Most companies hire a web engineer, a security specialist and a digital marketing agency separately, then hope the three work well together.
                   </p>
-                  <p className="italic text-[rgb(168,85,247)]">
+                  <p className="italic text-[#e9cdfa]">
                     EncryVia is all three, operating as one. We are a web development company in India with cybersecurity services, SEO, GEO optimization and paid ads on a single platform.
                   </p>
                   <p className="pt-1">
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-indigo-400 to-pink-400 font-bold not-italic">
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-200 via-pink-200 to-indigo-200 font-bold not-italic">
                       Plans start from ₹25,000.
                     </span>
                   </p>
@@ -54,7 +54,7 @@ const Hero = () => {
 
                 <Link to="/services" aria-label="View EncryVia services" className="w-full sm:w-auto">
                   <motion.button
-                    className="w-full sm:w-auto group px-6 sm:px-8 py-3.5 sm:py-4 border-2 border-purple-500/40 text-[rgb(168,85,247)] font-bold rounded-2xl hover:bg-purple-500/10 hover:border-purple-400 transition text-sm sm:text-base"
+                    className="w-full sm:w-auto group px-6 sm:px-8 py-3.5 sm:py-4 border-2 border-purple-400/60 bg-purple-950/35 text-purple-100 hover:text-white font-bold rounded-2xl hover:bg-purple-500/20 hover:border-purple-300 transition text-sm sm:text-base"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
@@ -70,7 +70,7 @@ const Hero = () => {
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5">
                   {/* Card 1 */}
                   <div className="p-2.5 sm:p-3 rounded-xl bg-white/[0.04] border border-white/10 flex flex-col items-center justify-center text-center space-y-1 hover:border-purple-400/40 backdrop-blur-md shadow-md transition-all duration-300">
-                    <div className="w-7 h-7 rounded-lg bg-purple-500/20 text-[rgb(168,85,247)] flex items-center justify-center border border-purple-500/30">
+                    <div className="w-7 h-7 rounded-lg bg-purple-500/20 text-purple-300 flex items-center justify-center border border-purple-400/40">
                       <Award size={14} />
                     </div>
                     <div className="text-base sm:text-lg font-black text-white tracking-tight">5+ yrs</div>
@@ -120,7 +120,7 @@ const Hero = () => {
         <motion.span 
           animate={{ opacity: [0.5, 1, 0.5] }} 
           transition={{ duration: 2, repeat: Infinity }}
-          className="text-[10px] uppercase font-extrabold tracking-widest text-[rgb(168,85,247)] whitespace-nowrap"
+          className="text-[10px] uppercase font-extrabold tracking-widest text-purple-300 whitespace-nowrap"
         >
           Scroll
         </motion.span>

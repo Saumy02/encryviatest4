@@ -85,7 +85,7 @@ const StrategicPartners = () => {
                   </span>
                 </div>
 
-                <span className="text-xs font-bold text-[rgb(168,85,247)] uppercase tracking-wider block mb-1">
+                <span className="text-xs font-bold text-purple-300 uppercase tracking-wider block mb-1">
                   {partner.category}
                 </span>
                 <h4 className="text-xl font-bold text-white mb-2">
@@ -96,7 +96,7 @@ const StrategicPartners = () => {
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-white/10 flex items-center space-x-1.5 text-xs text-[rgb(168,85,247)] font-semibold">
+              <div className="pt-3 border-t border-white/10 flex items-center space-x-1.5 text-xs text-purple-300 font-semibold">
                 <Icon size={14} />
                 <span>EncryVia Strategic Partner</span>
               </div>

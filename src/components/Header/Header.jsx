@@ -198,7 +198,7 @@ const Header = () => {
                 to="/about-us"
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
-                  isActive("/about-us") ? "text-[rgb(168,85,247)]" : "text-white hover:text-[rgb(168,85,247)]"
+                  isActive("/about-us") ? "text-purple-300" : "text-white hover:text-purple-300"
                 }`}
               >
                 About Us
@@ -212,8 +212,8 @@ const Header = () => {
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
                   isActive("/services") || location.pathname.startsWith("/services")
-                    ? "text-[rgb(168,85,247)]"
-                    : "text-white hover:text-[rgb(168,85,247)]"
+                    ? "text-purple-300"
+                    : "text-white hover:text-purple-300"
                 }`}
               >
                 Services
@@ -226,7 +226,7 @@ const Header = () => {
                 to="/innovations"
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
-                  isActive("/innovations") || isActive("/products") ? "text-[rgb(168,85,247)]" : "text-white hover:text-[rgb(168,85,247)]"
+                  isActive("/innovations") || isActive("/products") ? "text-purple-300" : "text-white hover:text-purple-300"
                 }`}
               >
                 Innovations
@@ -240,8 +240,8 @@ const Header = () => {
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
                   isActive("/clients-and-projects") || isActive("/our-clients-and-projects") || isActive("/clients-projects") || isActive("/projects")
-                    ? "text-[rgb(168,85,247)]"
-                    : "text-white hover:text-[rgb(168,85,247)]"
+                    ? "text-purple-300"
+                    : "text-white hover:text-purple-300"
                 }`}
               >
                 Clients and Projects
@@ -254,7 +254,7 @@ const Header = () => {
                 to="/faq"
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
-                  isActive("/faq") ? "text-[rgb(168,85,247)]" : "text-white hover:text-[rgb(168,85,247)]"
+                  isActive("/faq") ? "text-purple-300" : "text-white hover:text-purple-300"
                 }`}
               >
                 FAQ
@@ -267,7 +267,7 @@ const Header = () => {
                 to="/blog"
                 onClick={closeAllMenus}
                 className={`text-xl font-extrabold ${
-                  isActive("/blog") ? "text-[rgb(168,85,247)]" : "text-white hover:text-[rgb(168,85,247)]"
+                  isActive("/blog") ? "text-purple-300" : "text-white hover:text-purple-300"
                 }`}
               >
                 Blog

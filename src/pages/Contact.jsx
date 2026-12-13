@@ -257,7 +257,7 @@ const Contact = () => {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-2xl pointer-events-none" />
 
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-2xl bg-purple-500/20 border border-purple-500/30 text-[rgb(168,85,247)] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-2xl bg-purple-500/20 border border-purple-500/30 text-purple-300 flex items-center justify-center">
                     <MessageSquare size={20} />
                   </div>
                   <h2 className="text-2xl font-extrabold text-white">What Happens Next</h2>
@@ -269,7 +269,7 @@ const Contact = () => {
 
                 {/* How We Can Help Box */}
                 <div className="space-y-4 pt-2">
-                  <h3 className="text-sm font-extrabold text-[rgb(168,85,247)] tracking-wider uppercase flex items-center gap-2">
+                  <h3 className="text-sm font-extrabold text-purple-300 tracking-wider uppercase flex items-center gap-2">
                     <Zap size={14} className="text-amber-400" />
                     <span>Our Scoping Process:</span>
                   </h3>
@@ -325,7 +325,7 @@ const Contact = () => {
 
                 {/* Quick Topic Selection Pills */}
                 <div className="mb-6 space-y-2">
-                  <label className="text-xs font-bold uppercase tracking-wider text-[rgb(168,85,247)]">
+                  <label className="text-xs font-bold uppercase tracking-wider text-purple-300">
                     Service of Interest (Optional):
                   </label>
                   <div className="grid grid-cols-2 sm:grid-cols-2 gap-2">
@@ -354,7 +354,7 @@ const Contact = () => {
                       Full Name <span className="text-pink-400">*</span>
                     </label>
                     <div className="relative">
-                      <User size={18} className="absolute left-4 top-3.5 text-[rgb(168,85,247)]" />
+                      <User size={18} className="absolute left-4 top-3.5 text-purple-300" />
                       <input
                         id="fullName"
                         name="fullName"
@@ -377,7 +377,7 @@ const Contact = () => {
                         Email Address <span className="text-pink-400">*</span>
                       </label>
                       <div className="relative">
-                        <AtSign size={18} className="absolute left-4 top-3.5 text-[rgb(168,85,247)]" />
+                        <AtSign size={18} className="absolute left-4 top-3.5 text-purple-300" />
                         <input
                           id="email"
                           name="email"
@@ -398,7 +398,7 @@ const Contact = () => {
                         Phone Number <span className="text-pink-400">*</span>
                       </label>
                       <div className="relative">
-                        <PhoneCall size={18} className="absolute left-4 top-3.5 text-[rgb(168,85,247)]" />
+                        <PhoneCall size={18} className="absolute left-4 top-3.5 text-purple-300" />
                         <input
                           id="number"
                           name="number"
@@ -520,16 +520,16 @@ const Contact = () => {
                 className="p-6 rounded-3xl bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 backdrop-blur-xl shadow-xl space-y-4 hover:border-purple-500/40 transition-all duration-300 group"
               >
                 <div className="flex items-center justify-between">
-                  <div className="w-12 h-12 rounded-2xl bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30 flex items-center justify-center group-hover:scale-110 transition">
+                  <div className="w-12 h-12 rounded-2xl bg-purple-500/20 text-purple-300 border border-purple-500/30 flex items-center justify-center group-hover:scale-110 transition">
                     <MapPin size={24} />
                   </div>
-                  <span className="text-[10px] font-black px-2.5 py-1 rounded-full bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30">
+                  <span className="text-[10px] font-black px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
                     HEADQUARTED
                   </span>
                 </div>
 
                 <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-white group-hover:text-[rgb(168,85,247)] transition">Office Address</h3>
+                  <h3 className="text-xl font-bold text-white group-hover:text-purple-300 transition">Office Address</h3>
                   <p className="text-gray-300 text-sm font-medium leading-relaxed">
                     39/B Dwarka Expressway, Opposite Royal Oak International School, New Palam Vihar Phase 1, Gurugram, Haryana - 122017, India
                   </p>
@@ -690,7 +690,7 @@ const Contact = () => {
           >
             <div className="text-center space-y-2">
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white flex items-center justify-center gap-2">
-                <HelpCircle size={28} className="text-[rgb(168,85,247)]" />
+                <HelpCircle size={28} className="text-purple-300" />
                 <span>Frequently Asked Questions</span>
               </h2>
               <p className="text-gray-300 text-sm sm:text-base">
@@ -714,13 +714,13 @@ const Contact = () => {
                     <button
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? null : i)}
-                      className="w-full p-5 text-left font-bold text-white flex items-center justify-between gap-4 hover:text-[rgb(168,85,247)] transition-colors duration-200"
+                      className="w-full p-5 text-left font-bold text-white flex items-center justify-between gap-4 hover:text-purple-300 transition-colors duration-200"
                       aria-expanded={isOpen}
                     >
                       <span className="text-base sm:text-lg">{faq.q}</span>
                       <ChevronDown 
                         size={20} 
-                        className={`text-[rgb(168,85,247)] transition-transform duration-300 ease-out flex-shrink-0 ${isOpen ? 'rotate-180' : ''}`} 
+                        className={`text-purple-300 transition-transform duration-300 ease-out flex-shrink-0 ${isOpen ? 'rotate-180' : ''}`} 
                       />
                     </button>
 

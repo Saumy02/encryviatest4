@@ -183,7 +183,7 @@ const BlogPost = () => {
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pt-4">
             <Link 
               to="/blog"
-              className="inline-flex items-center space-x-2 text-xs sm:text-sm font-semibold text-[rgb(168,85,247)] hover:text-white transition px-3.5 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 shadow-sm"
+              className="inline-flex items-center space-x-2 text-xs sm:text-sm font-semibold text-purple-300 hover:text-white transition px-3.5 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 shadow-sm"
             >
               <ArrowLeft size={16} />
               <span>Back to All Articles</span>
@@ -229,7 +229,7 @@ const BlogPost = () => {
               {post.categories.map((cat, idx) => (
                 <span 
                   key={idx} 
-                  className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30 uppercase tracking-wider backdrop-blur-md"
+                  className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-purple-500/20 text-purple-300 border border-purple-500/30 uppercase tracking-wider backdrop-blur-md"
                 >
                   #{cat}
                 </span>
@@ -249,13 +249,13 @@ const BlogPost = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-white leading-tight">{post.author}</h4>
-                  <p className="text-xs text-[rgb(168,85,247)] font-medium">EncryVia Research & Engineering</p>
+                  <p className="text-xs text-purple-300 font-medium">EncryVia Research & Engineering</p>
                 </div>
               </div>
 
               <div className="flex items-center space-x-3 text-xs text-gray-400">
-                <span className="flex items-center gap-1.5 text-[rgb(168,85,247)]">
-                  <Calendar size={14} className="text-[rgb(168,85,247)]" />
+                <span className="flex items-center gap-1.5 text-purple-300">
+                  <Calendar size={14} className="text-purple-300" />
                   {formatDate(post.pubDate)}
                 </span>
                 <span>·</span>
@@ -295,8 +295,8 @@ const BlogPost = () => {
             {/* Article Footer Consultation CTA */}
             <div className="mt-14 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-purple-950/60 via-indigo-950/70 to-black/90 border border-purple-500/40 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl relative z-10">
               <div className="space-y-1.5 text-center sm:text-left">
-                <div className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[rgb(168,85,247)] uppercase tracking-widest">
-                  <ShieldCheck size={14} className="text-[rgb(168,85,247)]" />
+                <div className="inline-flex items-center gap-1.5 text-xs font-extrabold text-purple-300 uppercase tracking-widest">
+                  <ShieldCheck size={14} className="text-purple-300" />
                   <span>EncryVia Enterprise Advisory</span>
                 </div>
                 <h4 className="text-lg sm:text-xl font-bold text-white">Looking to implement these solutions for your infrastructure?</h4>
@@ -318,11 +318,11 @@ const BlogPost = () => {
             <div className="mt-16 mb-12">
               <div className="flex items-center justify-between mb-8">
                 <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
-                  <BookOpen size={20} className="text-[rgb(168,85,247)]" />
+                  <BookOpen size={20} className="text-purple-300" />
                   <span>More Technical Stories</span>
                 </h3>
 
-                <Link to="/blog" className="text-xs sm:text-sm font-semibold text-[rgb(168,85,247)] hover:text-white flex items-center gap-1">
+                <Link to="/blog" className="text-xs sm:text-sm font-semibold text-purple-300 hover:text-white flex items-center gap-1">
                   <span>View All</span>
                   <ChevronRight size={16} />
                 </Link>
@@ -347,16 +347,16 @@ const BlogPost = () => {
                         </div>
                       )}
 
-                      <div className="text-[11px] text-[rgb(168,85,247)] font-medium mb-2">
+                      <div className="text-[11px] text-purple-300 font-medium mb-2">
                         {formatDate(rel.pubDate)} · {rel.readTime}
                       </div>
 
-                      <h4 className="text-sm sm:text-base font-bold text-white group-hover:text-[rgb(168,85,247)] transition line-clamp-2 leading-snug mb-3">
+                      <h4 className="text-sm sm:text-base font-bold text-white group-hover:text-purple-300 transition line-clamp-2 leading-snug mb-3">
                         {rel.title}
                       </h4>
                     </div>
 
-                    <div className="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-indigo-400 font-semibold group-hover:text-[rgb(168,85,247)]">
+                    <div className="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-indigo-400 font-semibold group-hover:text-purple-300">
                       <span>Read Story</span>
                       <ArrowRight size={14} className="group-hover:translate-x-1 transition" />
                     </div>

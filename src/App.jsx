@@ -3,6 +3,7 @@ import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import { ErrorBoundary } from 'react-error-boundary';
+import siteBgImage from './fancy-tech-waves.webp';
 
 // --- Global Components ---
 import Header from './components/Header/Header';
@@ -145,11 +146,24 @@ const App = () => {
   return (
     <MotionConfig reducedMotion="user">
       <Router>
+        {/* Fixed Site Background (100lvh + dark fallback prevents mobile white-gap on scroll) */}
+        <div
+          aria-hidden="true"
+          className="fixed inset-x-0 top-0 w-full -z-10 pointer-events-none bg-[#090314] overflow-hidden"
+          style={{ height: '100lvh', minHeight: '100vh' }}
+        >
+          <img
+            src={siteBgImage}
+            alt=""
+            className="w-full h-full object-cover object-center opacity-75"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#090314]/55 via-[#130624]/45 to-[#090314]/80" />
+        </div>
+
         <GTMDeferredLoader />
         <ScrollToTop />
         <div
-          className="min-h-screen text-white font-sans flex flex-col bg-transparent"
-          style={{ background: 'transparent' }}
+          className="min-h-screen text-white font-sans flex flex-col bg-transparent relative z-10"
         >
           <div>
             <Header />

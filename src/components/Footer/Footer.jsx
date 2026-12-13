@@ -119,7 +119,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="text-gray-300 hover:text-indigo-400 transition-colors duration-300 p-2 bg-gray-800/50 rounded-lg hover:bg-indigo-500/20"
+                  className="text-gray-300 hover:text-indigo-300 transition-colors duration-300 p-2 bg-gray-800/50 rounded-lg hover:bg-indigo-500/20"
                 >
                   {social.icon}
                 </a>
@@ -133,7 +133,7 @@ const Footer = () => {
             <div className="space-y-3">
               {usefulLinks.map((link) => (
                 <div key={link.to}>
-                  <Link to={link.to} className="text-gray-300 hover:text-indigo-400 transition-colors duration-300 block text-base">
+                  <Link to={link.to} className="text-gray-300 hover:text-indigo-300 transition-colors duration-300 block text-base">
                     {link.label}
                   </Link>
                 </div>
@@ -147,7 +147,7 @@ const Footer = () => {
             <div className="space-y-3">
               {serviceLinks.map((link) => (
                 <div key={link.to}>
-                  <Link to={link.to} className="text-gray-300 hover:text-indigo-400 transition-colors duration-300 block text-base">
+                  <Link to={link.to} className="text-gray-300 hover:text-indigo-300 transition-colors duration-300 block text-base">
                     {link.label}
                   </Link>
                 </div>
@@ -160,34 +160,34 @@ const Footer = () => {
             <h3 className="text-xl sm:text-2xl font-semibold text-white">Contact Us</h3>
             <div className="space-y-4">
               <div className="flex items-center space-x-3 text-base">
-                <Mail size={20} className="text-indigo-400 flex-shrink-0" />
+                <Mail size={20} className="text-indigo-300 flex-shrink-0" />
                 <a href="mailto:info@encryvia.com" className="text-gray-300 hover:text-white transition-colors duration-300">
                   info@encryvia.com
                 </a>  
               </div>
               <div className="flex items-center space-x-3 text-base">
-                <Mail size={20} className="text-indigo-400 flex-shrink-0" />
+                <Mail size={20} className="text-indigo-300 flex-shrink-0" />
                 <a href="mailto:sales@encryvia.com" className="text-gray-300 hover:text-white transition-colors duration-300">
                   sales@encryvia.com
                 </a>
               </div>
 
               <div className="flex items-center space-x-3 text-base">
-                <Phone size={20} className="text-indigo-400 flex-shrink-0" />
+                <Phone size={20} className="text-indigo-300 flex-shrink-0" />
                 <a href="tel:+918796051145" className="text-gray-300 hover:text-white transition-colors duration-300">
                   +91 8796051145
                 </a>
               </div>
 
               <div className="flex items-center space-x-3 text-base">
-                <Phone size={20} className="text-indigo-400 flex-shrink-0" />
+                <Phone size={20} className="text-indigo-300 flex-shrink-0" />
                 <a href="tel:+916390215426" className="text-gray-300 hover:text-white transition-colors duration-300">
                   +91 6390215426
                 </a>
               </div>
 
               <div className="flex items-start space-x-3 text-base">
-                <MapPin size={20} className="text-indigo-400 flex-shrink-0 mt-0.5" />
+                <MapPin size={20} className="text-indigo-300 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-300 text-sm leading-relaxed">
                   39/B Dwarka Expressway, Opposite Royal Oak International School, New Palam Vihar Phase 1, Gurugram,
                   Haryana - 122017, India
@@ -204,7 +204,7 @@ const Footer = () => {
             
             {/* Copyright */}
             <p className="text-gray-400 text-sm sm:text-base text-center md:text-left">
-              © {new Date().getFullYear()} Encry<span className="text-[rgb(168,85,247)] font-semibold">Via</span>. All rights reserved. Crafted in India.
+              © {new Date().getFullYear()} Encry<span className="text-purple-300 font-semibold">Via</span>. All rights reserved. Crafted in India.
             </p>
 
             {/* Official Initiative Logos with Links */}

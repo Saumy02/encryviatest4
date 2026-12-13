@@ -162,7 +162,7 @@ const TimelineSection = () => {
 
                     <div className="flex items-center justify-between mb-4">
                       <div className="flex items-center space-x-2">
-                        <span className="px-3 py-1 rounded-full text-xs font-black bg-purple-500/20 text-[rgb(168,85,247)] border border-purple-500/30">
+                        <span className="px-3 py-1 rounded-full text-xs font-black bg-purple-500/20 text-purple-300 border border-purple-500/30">
                           {item.year}
                         </span>
                         <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold text-gray-400 bg-white/5 border border-white/10 uppercase tracking-widest">
@@ -180,7 +180,7 @@ const TimelineSection = () => {
                       {item.title}
                     </h3>
 
-                    <p className="text-xs sm:text-sm font-semibold text-[rgb(168,85,247)] mb-3">
+                    <p className="text-xs sm:text-sm font-semibold text-purple-300 mb-3">
                       {item.subtitle}
                     </p>
 
@@ -191,7 +191,7 @@ const TimelineSection = () => {
                     {/* Learn More link */}
                     <div className="mt-5 pt-4 border-t border-white/10 flex items-center justify-between">
                       <span className="text-xs font-bold text-gray-400">EncryVia Evolution</span>
-                      <span className="text-xs font-bold text-[rgb(168,85,247)] flex items-center space-x-1 group-hover:text-[rgb(168,85,247)]">
+                      <span className="text-xs font-bold text-purple-300 flex items-center space-x-1 group-hover:text-purple-300">
                         <span>Milestone Achieved</span>
                         <ArrowRight size={12} />
                       </span>

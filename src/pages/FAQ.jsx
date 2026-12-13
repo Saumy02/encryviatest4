@@ -221,7 +221,7 @@ const FAQ = () => {
               className="mt-6 max-w-xl mx-auto relative"
             >
               <div className="relative flex items-center">
-                <Search className="absolute left-4 w-5 h-5 text-[rgb(168,85,247)]" />
+                <Search className="absolute left-4 w-5 h-5 text-purple-300" />
                 <input
                   type="search"
                   placeholder="Search questions, GEO, entity schema, cybersecurity, stack..."
@@ -284,11 +284,11 @@ const FAQ = () => {
 
             {/* Expand / Collapse and Count bar */}
             <div className="flex items-center justify-between text-xs text-gray-400 px-2 max-w-4xl mx-auto">
-              <span>Showing <strong className="text-[rgb(168,85,247)] font-semibold">{filteredFaqs.length}</strong> questions</span>
+              <span>Showing <strong className="text-purple-300 font-semibold">{filteredFaqs.length}</strong> questions</span>
               {openId && (
                 <button 
                   onClick={() => setOpenId(null)} 
-                  className="hover:text-[rgb(168,85,247)] transition underline text-[rgb(168,85,247)]"
+                  className="hover:text-purple-300 transition underline text-purple-300"
                 >
                   Collapse
                 </button>
@@ -327,12 +327,12 @@ const FAQ = () => {
                         className="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none group"
                         aria-expanded={isOpen}
                       >
-                        <span className="text-base sm:text-lg lg:text-xl font-bold text-white group-hover:text-[rgb(168,85,247)] transition-colors duration-200 pr-4 flex items-center gap-3">
-                          <span className="text-[rgb(168,85,247)] text-xs font-mono opacity-60">#{faq.index}</span>
+                        <span className="text-base sm:text-lg lg:text-xl font-bold text-white group-hover:text-purple-300 transition-colors duration-200 pr-4 flex items-center gap-3">
+                          <span className="text-purple-300 text-xs font-mono opacity-60">#{faq.index}</span>
                           <span>{faq.question}</span>
                         </span>
                         <div
-                          className={`w-8 h-8 rounded-xl bg-white/5 flex items-center justify-center text-[rgb(168,85,247)] border border-white/10 group-hover:border-purple-400/40 flex-shrink-0 transition-transform duration-300 ease-out ${
+                          className={`w-8 h-8 rounded-xl bg-white/5 flex items-center justify-center text-purple-300 border border-white/10 group-hover:border-purple-400/40 flex-shrink-0 transition-transform duration-300 ease-out ${
                             isOpen ? 'rotate-180' : ''
                           }`}
                         >
@@ -436,7 +436,7 @@ const FAQ = () => {
           {/* ========================================================================= */}
           <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-r from-purple-950/60 via-indigo-950/80 to-slate-950/90 border border-purple-500/30 p-8 sm:p-10 backdrop-blur-2xl shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-2 text-center md:text-left">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-purple-500/20 text-[rgb(168,85,247)] text-xs font-bold border border-purple-500/30">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 text-xs font-bold border border-purple-500/30">
                 <span>Ready to execute?</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-white">

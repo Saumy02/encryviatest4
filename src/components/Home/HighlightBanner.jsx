@@ -154,7 +154,7 @@ const HighlightBanner = ({ slides }) => {
               <Link to={routeLink}>
                 <h4
                   className={`text-lg sm:text-xl font-bold transition-all duration-300 flex items-center space-x-1 ${
-                    isHovered ? 'text-[rgb(168,85,247)] scale-105' : 'text-gray-300 group-hover:text-white'
+                    isHovered ? 'text-purple-300 scale-105' : 'text-gray-300 group-hover:text-white'
                   }`}
                 >
                   <span>{slide.title}</span>

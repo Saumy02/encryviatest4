@@ -303,7 +303,7 @@ const Blog = () => {
                       <div>
                         {/* Meta Tags */}
                         <div className="flex flex-wrap items-center gap-3 text-xs text-gray-400 mb-4">
-                          <span className="flex items-center gap-1 text-[rgb(168,85,247)] font-medium">
+                          <span className="flex items-center gap-1 text-purple-300 font-medium">
                             <Calendar size={13} />
                             {formatDate(featuredPost.pubDate)}
                           </span>
@@ -317,7 +317,7 @@ const Blog = () => {
                         {/* Title */}
                         <Link 
                           to={`/blog/${featuredPost.slug}`}
-                          className="block group-hover:text-[rgb(168,85,247)] transition-colors"
+                          className="block group-hover:text-purple-300 transition-colors"
                         >
                           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight mb-4 break-words">
                             {featuredPost.title}
@@ -411,7 +411,7 @@ const Blog = () => {
 
                       {/* Meta info */}
                       <div className="flex items-center justify-between text-xs text-gray-400 mb-3">
-                        <span className="flex items-center gap-1 text-[rgb(168,85,247)] font-medium">
+                        <span className="flex items-center gap-1 text-purple-300 font-medium">
                           <Calendar size={12} />
                           {formatDate(post.pubDate)}
                         </span>
@@ -424,7 +424,7 @@ const Blog = () => {
                       {/* Title */}
                       <Link 
                         to={`/blog/${post.slug}`}
-                        className="block group-hover:text-[rgb(168,85,247)] transition-colors"
+                        className="block group-hover:text-purple-300 transition-colors"
                       >
                         <h3 className="text-lg sm:text-xl font-bold text-white mb-3 leading-snug line-clamp-2">
                           {post.title}
@@ -453,7 +453,7 @@ const Blog = () => {
                     <div className="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
                       <Link
                         to={`/blog/${post.slug}`}
-                        className="inline-flex items-center space-x-1.5 text-[rgb(168,85,247)] hover:text-white font-bold text-xs group/btn py-1"
+                        className="inline-flex items-center space-x-1.5 text-purple-300 hover:text-white font-bold text-xs group/btn py-1"
                       >
                         <span>Read Story</span>
                         <ArrowRight size={13} className="transition-transform group-hover/btn:translate-x-1" />

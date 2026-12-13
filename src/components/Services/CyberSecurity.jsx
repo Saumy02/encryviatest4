@@ -406,7 +406,7 @@ const CyberSecurity = () => {
                         className="bg-white/[0.03] hover:bg-white/[0.05] backdrop-blur-xl rounded-2xl p-5 sm:p-6 border border-white/15 hover:border-[rgba(168,85,247,0.5)] space-y-3.5 shadow-xl transition-all duration-300"
                         variants={itemVariants}
                       >
-                        <h4 className="text-base sm:text-lg font-bold text-[rgb(168,85,247)] flex items-center gap-2">
+                        <h4 className="text-base sm:text-lg font-bold text-purple-300 flex items-center gap-2">
                           <span>{section.listTitle}</span>
                         </h4>
                         <ul className="space-y-2.5 sm:space-y-3">

@@ -188,7 +188,7 @@ const Products = () => {
 
                   {/* Feature Highlights */}
                   <div className="mb-8">
-                    <h4 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[rgb(168,85,247)] mb-4 flex items-center gap-2">
+                    <h4 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-purple-300 mb-4 flex items-center gap-2">
                       Key Capabilities & Features
                     </h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
@@ -196,7 +196,7 @@ const Products = () => {
                         const parts = feat.split(': ');
                         return (
                           <div key={idx} className="flex items-start space-x-2.5 text-xs sm:text-sm text-gray-200 bg-white/[0.02] p-3 sm:p-4 rounded-xl border border-white/5">
-                            <CheckCircle2 className="w-4 h-4 text-[rgb(168,85,247)] flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" />
                             <div>
                               {parts.length > 1 ? (
                                 <>
@@ -300,7 +300,7 @@ const Products = () => {
                 </div>
 
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-1.5 break-words">{selectedProduct.name}</h3>
-                <p className="text-[rgb(168,85,247)] text-xs sm:text-sm font-semibold mb-4">{selectedProduct.tagline}</p>
+                <p className="text-purple-300 text-xs sm:text-sm font-semibold mb-4">{selectedProduct.tagline}</p>
 
                 {selectedProduct.image && (
                   <div className="mb-6 rounded-2xl overflow-hidden border border-purple-500/40 bg-black shadow-2xl">
@@ -317,7 +317,7 @@ const Products = () => {
                 </p>
 
                 <div className="space-y-4 mb-6">
-                  <h4 className="text-xs font-bold text-[rgb(168,85,247)] uppercase tracking-widest flex items-center gap-2">
+                  <h4 className="text-xs font-bold text-purple-300 uppercase tracking-widest flex items-center gap-2">
                     Key Capabilities & Features
                   </h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -325,7 +325,7 @@ const Products = () => {
                       const parts = feat.split(': ');
                       return (
                         <div key={idx} className="flex items-start space-x-2 text-xs sm:text-sm text-gray-200 bg-white/[0.03] p-2.5 rounded-lg border border-white/5">
-                          <CheckCircle2 className="w-4 h-4 text-[rgb(168,85,247)] flex-shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" />
                           <div>
                             {parts.length > 1 ? (
                               <>
